@@ -1,28 +1,244 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T15:19:37.880917+00:00",
-    "total_jobs": 2056,
+    "generated_at": "2026-11-29T23:50:06.346882+00:00",
+    "total_jobs": 2035,
     "sources": {
       "careeronestop": 0,
       "theirstack": 0,
       "remotive": 0,
       "greenhouse": 331,
       "usajobs": 232,
-      "adzuna": 1561
+      "adzuna": 1536
     },
     "categories": {
-      "IT": 790,
-      "Cyber": 603,
-      "Data": 174,
-      "Infrastructure": 108,
-      "Software": 384,
-      "AI/ML": 132,
-      "Cloud": 78
+      "AI/ML": 130,
+      "Cyber": 591,
+      "IT": 782,
+      "Software": 389,
+      "Data": 168,
+      "Infrastructure": 106,
+      "Cloud": 76
     },
     "federal_count": 217,
-    "geocoded_count": 1357
+    "geocoded_count": 1338
   },
   "jobs": [
+    {
+      "id": "gh_anthropic_5391016008",
+      "title": "Forward Deployed Engineer",
+      "company": "Anthropic",
+      "location": {
+        "display": "Munich, Germany",
+        "city": "Munich",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working…",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+      "posted": "2026-11-29T18:01:44-05:00",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Greenhouse",
+      "federal": false,
+      "categories": [
+        "AI/ML"
+      ],
+      "fingerprint": "f6227d20b49bd151"
+    },
+    {
+      "id": "adzuna_5982771845",
+      "title": "Submit Resume for Various Positions",
+      "company": "Advanced Technology Leaders Inc",
+      "location": {
+        "display": "Augusta, Richmond County",
+        "city": "Augusta",
+        "state": "NY",
+        "remote": false,
+        "lat": 42.9,
+        "lng": -75.5
+      },
+      "description": "Job Description Job Description \\n \\n \\n \\n \\n \\n \\n ATL is consistently looking for applicants to fill positions that may become available in the future. These positions range from technical or administrative and corporate office positions such as Electronic Warfare Analyst, Electronic Warfare…",
+      "url": "https://www.adzuna.com/land/ad/5982771845?se=atpzMU_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=CFF4DB197C65A700BA3E2E156FF75476F8E60D45",
+      "posted": "2026-11-29T12:49:42Z",
+      "salary_min": 83650.69,
+      "salary_max": 83650.69,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "a08bb80a6952a295"
+    },
+    {
+      "id": "adzuna_5982767560",
+      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
+      "company": "HARDY INDUSTRIES",
+      "location": {
+        "display": "Maricopa, Pinal County",
+        "city": "Maricopa",
+        "state": "AZ",
+        "remote": false,
+        "lat": 33.0073,
+        "lng": -111.9324
+      },
+      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
+      "url": "https://www.adzuna.com/land/ad/5982767560?se=_Mm0I0_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=02B727284DEB2FBD4144C85FD909FD65F9927AD9",
+      "posted": "2026-11-29T12:47:37Z",
+      "salary_min": 46398.16,
+      "salary_max": 46398.16,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "df58d7fd41f5a75c"
+    },
+    {
+      "id": "adzuna_5982766902",
+      "title": "Junior Embedded Software Engineer (cleared)",
+      "company": "General Dynamics Mission Systems, Inc",
+      "location": {
+        "display": "Fort Wayne, Allen County",
+        "city": "Fort Wayne",
+        "state": "IN",
+        "remote": false,
+        "lat": 41.0793,
+        "lng": -85.1394
+      },
+      "description": "Job Description Job Description Overview \\n General Dynamics Mission Systems (GDMS) engineers a diverse portfolio of high technology solutions, products and services that enable customers to successfully execute missions across all domains of operation. With a global team of 12,000 top…",
+      "url": "https://www.adzuna.com/land/ad/5982766902?se=3P7FdU_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=43CBE3F3F73C73545DEF869F97DB50DD02B7F94A",
+      "posted": "2026-11-29T12:47:18Z",
+      "salary_min": 94417.93,
+      "salary_max": 94417.93,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "dc5af943ec987e30"
+    },
+    {
+      "id": "adzuna_5982766429",
+      "title": "Software Engineer - Entry Level for Crypto and Cross Domain Solutions",
+      "company": "General Dynamics Mission Systems, Inc",
+      "location": {
+        "display": "Scottsdale, Maricopa County",
+        "city": "Scottsdale",
+        "state": "AZ",
+        "remote": false,
+        "lat": 33.4942,
+        "lng": -111.9261
+      },
+      "description": "Job Description Job Description Overview \\n General Dynamics Mission Systems (GDMS) engineers a diverse portfolio of high technology solutions, products and services that enable customers to successfully execute missions across all domains of operation. With a global team of 12,000 top…",
+      "url": "https://www.adzuna.com/land/ad/5982766429?se=tpTRhk_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=AAACF764A39C2D8871B2E26A7400958CCFBFD226",
+      "posted": "2026-11-29T12:47:05Z",
+      "salary_min": 104276.57,
+      "salary_max": 104276.57,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "353a4321a61a6eeb"
+    },
+    {
+      "id": "adzuna_5982734352",
+      "title": "Information Security Analyst",
+      "company": "Phyton Talent Advisors",
+      "location": {
+        "display": "Grand Central, Manhattan",
+        "city": "Grand Central",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Job Description Our Client, a global financial services organization, is seeking three Information Security Analysts with strong hands-on security engineering or security architecture backgrounds. The ideal candidate will have a deep understanding of infrastructure security, security controls,…",
+      "url": "https://www.adzuna.com/details/5982734352?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-29T12:04:39Z",
+      "salary_min": 113015.54,
+      "salary_max": 113015.54,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "32b8990a723f5e6d"
+    },
+    {
+      "id": "adzuna_5982728806",
+      "title": "Protective Security Resource & Countermeasure Integration Analyst, Junior",
+      "company": "TeleSolv Consulting",
+      "location": {
+        "display": "Trade, Alexandria City",
+        "city": "Trade",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Job Description Application Deadline: 4 December 2026 \\n Department: Federal Services \\n Location: Alexandria, VA \\n Compensation: $65,000 - $75,000 / year Description TeleSolv Consulting is seeking a Protective Security Resource & Countermeasure Integration Analyst, Junior to support Government…",
+      "url": "https://www.adzuna.com/land/ad/5982728806?se=0llU4k7s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=A4CBA76E93C2D949614C07E01CB6DBEFE403F5F2",
+      "posted": "2026-11-29T11:56:27Z",
+      "salary_min": 63759.77,
+      "salary_max": 63759.77,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "2876a579711da83c"
+    },
+    {
+      "id": "adzuna_5982723454",
+      "title": "IT Support Technician",
+      "company": "Indotronix Avani Group",
+      "location": {
+        "display": "Corpus Christi, Nueces County",
+        "city": "Corpus Christi",
+        "state": "TX",
+        "remote": false,
+        "lat": 27.8006,
+        "lng": -97.3964
+      },
+      "description": "Job Description \\n \\n \\n Job Title: IT Support Technician \\n Location: Corpus Christi, TX 78405 \\n Duration: 12 Months \\n Only W2 \\n \\n General IT Support Technician with workstation support experience. \\n Onsite role - candidates must be local and willing to work onsite every day. \\n \\n Potential…",
+      "url": "https://www.adzuna.com/details/5982723454?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-29T11:51:29Z",
+      "salary_min": 77044.91,
+      "salary_max": 77044.91,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "b67153fadfbc0b40"
+    },
+    {
+      "id": "adzuna_5982715678",
+      "title": "System Engineer, Electric Distribution",
+      "company": "MissionHires",
+      "location": {
+        "display": "West Indianapolis, Marion County",
+        "city": "West Indianapolis",
+        "state": "IN",
+        "remote": false,
+        "lat": 39.9,
+        "lng": -86.3
+      },
+      "description": "Job Description Indiana's largest not-for-profit electric distribution cooperative is hiring a System Engineer for its Engineering team in Martinsville, Indiana, about 30 minutes south of the Indianapolis airport. The co-op serves 35,000 meters over 3,657 miles of line. You will plan, design,…",
+      "url": "https://www.adzuna.com/details/5982715678?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-29T11:24:48Z",
+      "salary_min": 103073.9,
+      "salary_max": 103073.9,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "3bb3946eafc22b19"
+    },
     {
       "id": "adzuna_5982683822",
       "title": "Network Administrator for RCORP-I grant and ROSI-CMREN",
@@ -276,7 +492,7 @@
         "lng": -96.6989
       },
       "description": "Description Working in Cybersecurity takes a passion for balancing technology with determining the inherent risk of a vulnerability by balancing preventative controls against known exploits, and above all, vigilance in keeping JPMC technology secure for our customers & clients. You’ll be on the…",
-      "url": "https://www.adzuna.com/land/ad/5982541265?se=iNSRiQfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=633107642AE777DFCF25E56855FF3081E633BC27",
+      "url": "https://www.adzuna.com/land/ad/5982541265?se=0llU4k7s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=633107642AE777DFCF25E56855FF3081E633BC27",
       "posted": "2026-11-29T06:15:13Z",
       "salary_min": 118750,
       "salary_max": 150000,
@@ -286,30 +502,6 @@
         "Cyber"
       ],
       "fingerprint": "342acfdb01c5cb0a"
-    },
-    {
-      "id": "adzuna_5982537491",
-      "title": "Client Relations & Business Operations Associate",
-      "company": "Vigilon Cyber",
-      "location": {
-        "display": "Saint Petersburg, Pinellas County",
-        "city": "Saint Petersburg",
-        "state": "FL",
-        "remote": false,
-        "lat": 27.7676,
-        "lng": -82.6403
-      },
-      "description": "Job Description About Vigilon Cyber \\n Vigilon Cyber is a rapidly growing cybersecurity testing and regulatory compliance firm helping technology manufacturers develop secure products and navigate increasingly complex international regulatory requirements. \\n We work with innovative companies…",
-      "url": "https://www.adzuna.com/details/5982537491?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-29T05:37:54Z",
-      "salary_min": 59036.91,
-      "salary_max": 59036.91,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "11b154e6c85bd817"
     },
     {
       "id": "adzuna_5982522457",
@@ -468,7 +660,7 @@
         "lng": -77.0469
       },
       "description": "Job Title: Help Desk Analyst Job Category: Information Technology Time Type: Full time Minimum Clearance Required to Start: Secret Employee Type: Regular Percentage of Travel Required: Up to 10% Type of Travel: Continental US * * * The Opportunity: As a Help Desk Analyst, you will support complex…",
-      "url": "https://www.adzuna.com/land/ad/5982416671?se=2t4Brgfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=82DEAB0FFC8543F6EBE80122BDC4598F32D5B0E6",
+      "url": "https://www.adzuna.com/land/ad/5982416671?se=njdFBk_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=82DEAB0FFC8543F6EBE80122BDC4598F32D5B0E6",
       "posted": "2026-11-29T01:42:34Z",
       "salary_min": 86600,
       "salary_max": 181800,
@@ -492,7 +684,7 @@
         "lng": -117.3755
       },
       "description": "Job Title: Software Developer (.NET/Angular) Job Category: Information Technology Time Type: Full time Minimum Clearance Required to Start: Secret Employee Type: Regular Percentage of Travel Required: Up to 10% Type of Travel: Continental US * * * The Opportunity: CACI is seeking a highly skilled…",
-      "url": "https://www.adzuna.com/land/ad/5982416573?se=1IWCLAjs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=A80F1CD9B2757A95D8B1DC9901FA764C155751B6",
+      "url": "https://www.adzuna.com/land/ad/5982416573?se=tEaofU_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=A80F1CD9B2757A95D8B1DC9901FA764C155751B6",
       "posted": "2026-11-29T01:41:32Z",
       "salary_min": 82700,
       "salary_max": 173900,
@@ -600,104 +792,6 @@
       "fingerprint": "970a3725538d0845"
     },
     {
-      "id": "adzuna_5982341737",
-      "title": "IT Support Supervisor",
-      "company": "Dobbs Equipment",
-      "location": {
-        "display": "Riverview, Hillsborough County",
-        "city": "Riverview",
-        "state": "FL",
-        "remote": false,
-        "lat": 27.872,
-        "lng": -82.4388
-      },
-      "description": "Job Description Job Description Summary of Primary Functions : \\n The IT Support Supervisor leads the IT Support team at Dobbs Equipment, with the IT Specialists reporting directly to this position. Building on the core IT Support Specialist role, the Supervisor manages the team's people,…",
-      "url": "https://www.adzuna.com/land/ad/5982341737?se=uJxetQfs8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=1AC336A6A8DE74ECF39216C8CFE04707C6C90D7F",
-      "posted": "2026-11-29T00:43:13Z",
-      "salary_min": 72034.9,
-      "salary_max": 72034.9,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "0f0da994e422abd1"
-    },
-    {
-      "id": "adzuna_5982340951",
-      "title": "Security Analyst/Technical Support Analyst",
-      "company": "Apollo Technology Solutions LLC",
-      "location": {
-        "display": "Richmond, Richmond County",
-        "city": "Richmond",
-        "state": "NY",
-        "remote": false,
-        "lat": 40.6982,
-        "lng": -73.8345
-      },
-      "description": "Job Description Job Description Title: Security Analyst/Technical Support Analyst \\n Location: Richmond VA(Hybrid) \\n Duration: 8 Months \\n Interview type: in-person \\n \\n \\n Job Description: \\nThe client enterprise level EHR Security Analyst will be responsible for supporting the security, access,…",
-      "url": "https://www.adzuna.com/land/ad/5982340951?se=iNSRiQfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=B6B7132CDAE63D51885E4101C224C8B8AFD013E9",
-      "posted": "2026-11-29T00:42:50Z",
-      "salary_min": 85733.7,
-      "salary_max": 85733.7,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber",
-        "IT"
-      ],
-      "fingerprint": "e600b7edd2fcab3f"
-    },
-    {
-      "id": "adzuna_5982339912",
-      "title": "Security Analyst I",
-      "company": "Summit Utilities Inc",
-      "location": {
-        "display": "Fort Smith, Sebastian County",
-        "city": "Fort Smith",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Job Description Job Description \\n \\n \\n Join our growing team and discover why Summit Utilities, Inc. continues to earn national and regional recognition as an employer of choice. Our recognitions include Best Places to Work in Maine (2019–2025); Best Places to Work in Arkansas (2020, 2023, 2025);…",
-      "url": "https://www.adzuna.com/land/ad/5982339912?se=QhRXogfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=A884921AA0053BFC9C0F9DD14701A3213760B75A",
-      "posted": "2026-11-29T00:42:25Z",
-      "salary_min": 61775.11,
-      "salary_max": 61775.11,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "d7b0523dd7d300ba"
-    },
-    {
-      "id": "adzuna_5982339550",
-      "title": "Entry-Level Tableau Developer and Data Analyst/data scientist",
-      "company": "SynergisticIT",
-      "location": {
-        "display": "Atlanta, Fulton County",
-        "city": "Atlanta",
-        "state": "GA",
-        "remote": false,
-        "lat": 33.749,
-        "lng": -84.388
-      },
-      "description": "Job Description Job Description Your Degree Was Only the Beginning — Now It's Time to Get Hired \\n - Get Hired with a Process which Works ! \\nA CS degree gives you a foundation, but employers want more — they want proof you can apply your knowledge in real world scenarios. SynergisticIT helps you…",
-      "url": "https://www.adzuna.com/land/ad/5982339550?se=hmCFAQjs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=C9A7AF2CB666508BB592FAE104E28636A4DC07B0",
-      "posted": "2026-11-29T00:42:16Z",
-      "salary_min": 105474.96,
-      "salary_max": 105474.96,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "AI/ML",
-        "Data"
-      ],
-      "fingerprint": "33a59595712879d3"
-    },
-    {
       "id": "adzuna_5982339436",
       "title": "Fiber Testing and/or Splicing IT Technician Contractor",
       "company": "HARDY INDUSTRIES",
@@ -710,7 +804,7 @@
         "lng": -110.7053
       },
       "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982339436?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=E3DE783A4ED7D6D930466E9ADF97105488F14FD1",
+      "url": "https://www.adzuna.com/land/ad/5982339436?se=_Mm0I0_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=E3DE783A4ED7D6D930466E9ADF97105488F14FD1",
       "posted": "2026-11-29T00:42:13Z",
       "salary_min": 44884.82,
       "salary_max": 44884.82,
@@ -720,102 +814,6 @@
         "IT"
       ],
       "fingerprint": "3488630e46c63a8c"
-    },
-    {
-      "id": "adzuna_5982339337",
-      "title": "Submit Resume for Various Positions",
-      "company": "Advanced Technology Leaders Inc",
-      "location": {
-        "display": "Augusta, Richmond County",
-        "city": "Augusta",
-        "state": "NY",
-        "remote": false,
-        "lat": 42.9,
-        "lng": -75.5
-      },
-      "description": "Job Description Job Description \\n \\n \\n \\n \\n \\n \\n ATL is consistently looking for applicants to fill positions that may become available in the future. These positions range from technical or administrative and corporate office positions such as Electronic Warfare Analyst, Electronic Warfare…",
-      "url": "https://www.adzuna.com/land/ad/5982339337?se=SIlX2wfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=895C4B280931B1CEC871DBBE31867E0586DECA0B",
-      "posted": "2026-11-29T00:42:11Z",
-      "salary_min": 83650.69,
-      "salary_max": 83650.69,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "a08bb80a6952a295"
-    },
-    {
-      "id": "adzuna_5982339275",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "Wickenburg, Maricopa County",
-        "city": "Wickenburg",
-        "state": "AZ",
-        "remote": false,
-        "lat": 33.2765,
-        "lng": -112.1872
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982339275?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=8A4144735C29B5DC57E6DC9D19BB1295E1551452",
-      "posted": "2026-11-29T00:42:09Z",
-      "salary_min": 54431.3,
-      "salary_max": 54431.3,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "64ac4666e800bca2"
-    },
-    {
-      "id": "adzuna_5982339067",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "Green Valley, Pima County",
-        "city": "Green Valley",
-        "state": "AZ",
-        "remote": false,
-        "lat": 31.8543,
-        "lng": -111.0003
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982339067?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=EAFE4E6F63541287C032D0E63CBDB245C3BFC097",
-      "posted": "2026-11-29T00:42:04Z",
-      "salary_min": 44022.21,
-      "salary_max": 44022.21,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "8b903d645d41f8ea"
-    },
-    {
-      "id": "adzuna_5982338166",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "San Tan Valley, Pinal County",
-        "city": "San Tan Valley",
-        "state": "AZ",
-        "remote": false,
-        "lat": 34.2,
-        "lng": -111.7
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982338166?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=44B696925294CE8EEA38C0E395DF97DED3CAA9A8",
-      "posted": "2026-11-29T00:41:39Z",
-      "salary_min": 47048.89,
-      "salary_max": 47048.89,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "0ad2a1a44e9737f9"
     },
     {
       "id": "adzuna_5982338137",
@@ -830,7 +828,7 @@
         "lng": -111.8413
       },
       "description": "Job Description Job Description Must be a U.S. Citizen \\n Phoenix Cyber is looking for SOC Analysts to join our client delivery team. This is onsite at the client location in Chandler, AZ. This is a shift work position with some overnight work. \\n \\n Monitor and analyze network traffic, Intrusion…",
-      "url": "https://www.adzuna.com/land/ad/5982338137?se=Nvj8kgfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=51468B0D70EF201A3BF896A906334B524090676D",
+      "url": "https://www.adzuna.com/land/ad/5982338137?se=zB5n7U7s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=51468B0D70EF201A3BF896A906334B524090676D",
       "posted": "2026-11-29T00:41:37Z",
       "salary_min": 71901.82,
       "salary_max": 71901.82,
@@ -854,7 +852,7 @@
         "lng": null
       },
       "description": "Job Description Job Description \\n Why Guide Star? Guide Star is a managed services provider specializing in IT technical and end user support, monitoring, managed wireless solutions and security for medium to large size businesses, MDU, and hospitality organizations across the US and Canada. We…",
-      "url": "https://www.adzuna.com/land/ad/5982338056?se=etX03Qfs8RGs6pHCHepgOg&utm_medium=api&utm_source=4614dda1&v=3FCC12DA9C042E4F42937AFD955699E95766788B",
+      "url": "https://www.adzuna.com/land/ad/5982338056?se=3M87NE_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=3FCC12DA9C042E4F42937AFD955699E95766788B",
       "posted": "2026-11-29T00:41:32Z",
       "salary_min": 111587.08,
       "salary_max": 111587.08,
@@ -864,126 +862,6 @@
         "IT"
       ],
       "fingerprint": "46db941dec5cbcda"
-    },
-    {
-      "id": "adzuna_5982337874",
-      "title": "Project Technician",
-      "company": "Compucom Staffing",
-      "location": {
-        "display": "Akron, Summit County",
-        "city": "Akron",
-        "state": "OH",
-        "remote": false,
-        "lat": 41.0814,
-        "lng": -81.519
-      },
-      "description": "Job Description Job Description At CompucomStaffing , you’re more than just a number. Our employee relationship managers support you throughout your engagement, providing career guidance and reemployment assistance. \\n \\nWe have a new opportunity for a Project IT Technician to join our client's…",
-      "url": "https://www.adzuna.com/land/ad/5982337874?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=4D713A52870C5B9EAAC482D4BE8EDF443EFAE337",
-      "posted": "2026-11-29T00:41:26Z",
-      "salary_min": 45814.25,
-      "salary_max": 45814.25,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "6b3b89028169694a"
-    },
-    {
-      "id": "adzuna_5982337497",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "El Mirage, Maricopa County",
-        "city": "El Mirage",
-        "state": "AZ",
-        "remote": false,
-        "lat": 33.6082,
-        "lng": -112.3241
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982337497?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=741EED9A490A6D3566267FE5A59F94604AEDD77C",
-      "posted": "2026-11-29T00:41:11Z",
-      "salary_min": 44167.33,
-      "salary_max": 44167.33,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "fdca30a01a8332ac"
-    },
-    {
-      "id": "adzuna_5982337443",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "US",
-        "city": "US",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982337443?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=CDDBBB2F13257D4D4E2A3157BC1AABFE531209B7",
-      "posted": "2026-11-29T00:41:08Z",
-      "salary_min": 44052.03,
-      "salary_max": 44052.03,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "9c9ac9277ba8d55f"
-    },
-    {
-      "id": "adzuna_5982337339",
-      "title": "Business Intelligence Analyst",
-      "company": "Strivector",
-      "location": {
-        "display": "Southfield, Oakland County",
-        "city": "Southfield",
-        "state": "MI",
-        "remote": false,
-        "lat": 42.4723,
-        "lng": -83.294
-      },
-      "description": "Job Description Job Description \\n Strivector Corp is a National Recruiting and Staffing agency established in 2012 and headquartered in Austin, Texas. We are a preferred partner for several Fortune 500 companies nationwide. Strivector has been consistently rated a rare 4.6/5 on Google, Indeed and…",
-      "url": "https://www.adzuna.com/land/ad/5982337339?se=PDzQCwjs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=3E64316F66947618BD000FBD001CEDC8E9849ED0",
-      "posted": "2026-11-29T00:41:04Z",
-      "salary_min": 104125.12,
-      "salary_max": 104125.12,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Data"
-      ],
-      "fingerprint": "3d6bd7c1d698792b"
-    },
-    {
-      "id": "adzuna_5982336874",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "Peoria, Maricopa County",
-        "city": "Peoria",
-        "state": "AZ",
-        "remote": false,
-        "lat": 33.5761,
-        "lng": -112.2344
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982336874?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=4F2E8C7F7C257B6B5FEF68F8A445462C02B8C6B4",
-      "posted": "2026-11-29T00:40:47Z",
-      "salary_min": 44317.29,
-      "salary_max": 44317.29,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "a410703f5258c5a2"
     },
     {
       "id": "adzuna_5982336588",
@@ -998,7 +876,7 @@
         "lng": -112.3438
       },
       "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982336588?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=2BE0C5CEF314A815CB655F7232E0E2EF196AFAA0",
+      "url": "https://www.adzuna.com/land/ad/5982336588?se=_Mm0I0_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=2BE0C5CEF314A815CB655F7232E0E2EF196AFAA0",
       "posted": "2026-11-29T00:40:35Z",
       "salary_min": 45485.86,
       "salary_max": 45485.86,
@@ -1008,54 +886,6 @@
         "IT"
       ],
       "fingerprint": "4d518b3fb95e53d0"
-    },
-    {
-      "id": "adzuna_5982336557",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "Prescott, Yavapai County",
-        "city": "Prescott",
-        "state": "AZ",
-        "remote": false,
-        "lat": 34.5917,
-        "lng": -112.4265
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982336557?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=8B662DEA77467B669BE4E8098EFA770DF48AB4A8",
-      "posted": "2026-11-29T00:40:34Z",
-      "salary_min": 43417.86,
-      "salary_max": 43417.86,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "acabb5715d0431a0"
-    },
-    {
-      "id": "adzuna_5982336473",
-      "title": "Fiber Testing and/or Splicing IT Technician Contractor",
-      "company": "HARDY INDUSTRIES",
-      "location": {
-        "display": "Gila Bend, Maricopa County",
-        "city": "Gila Bend",
-        "state": "AZ",
-        "remote": false,
-        "lat": 32.9306,
-        "lng": -112.7468
-      },
-      "description": "Job Description Job Description Benefits: \\n \\n \\n Flexible schedule \\n Profit sharing \\n Training & development \\n \\n This Is Not Your Average Fiber Technician Job \\n There is another post for IT Technicians as well, this is meant for FIBER techs \\n \\n \\n Are you a hands-on Fiber Optic, I.T., or…",
-      "url": "https://www.adzuna.com/land/ad/5982336473?se=yje4zAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=F31C5FEE946981F81A48E732DD7307B73D80D141",
-      "posted": "2026-11-29T00:40:30Z",
-      "salary_min": 47054.14,
-      "salary_max": 47054.14,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "00942fcdddf0caf0"
     },
     {
       "id": "adzuna_5982324189",
@@ -1080,30 +910,6 @@
         "IT"
       ],
       "fingerprint": "34d4eb41b628eda8"
-    },
-    {
-      "id": "adzuna_5982324181",
-      "title": "Systems Engineer (MSP) – Infrastructure, Cloud & Networking",
-      "company": "Bowman Williams",
-      "location": {
-        "display": "Reston, Fairfax County",
-        "city": "Reston",
-        "state": "VA",
-        "remote": false,
-        "lat": 38.9687,
-        "lng": -77.3411
-      },
-      "description": "Systems Engineer (MSP) – Infrastructure, Cloud & Networking | $80K–$120K Bonus Schedule: Full-Time | Onsite Compensation: $80,000–$120,000 Annual Profit-Sharing Bonus About the Opportunity We are a rapidly growing, nationally recognized Managed Service Provider (MSP) based in Northern Virginia,…",
-      "url": "https://www.adzuna.com/details/5982324181?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-28T23:39:54Z",
-      "salary_min": 111985.47,
-      "salary_max": 111985.47,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "aa9fdcef1262d5f9"
     },
     {
       "id": "adzuna_5982324139",
@@ -1224,30 +1030,6 @@
         "Cyber"
       ],
       "fingerprint": "a10578935f0cb261"
-    },
-    {
-      "id": "adzuna_5982323670",
-      "title": "IT Support Technician",
-      "company": "Indotronix Avani Group",
-      "location": {
-        "display": "Corpus Christi, Nueces County",
-        "city": "Corpus Christi",
-        "state": "TX",
-        "remote": false,
-        "lat": 27.8006,
-        "lng": -97.3964
-      },
-      "description": "Job Title: IT Support Technician Location: Corpus Christi, TX 78405 Duration: 12 Months Only W2 General IT Support Technician with workstation support experience. Onsite role - candidates must be local and willing to work onsite every day. Potential for occasional OT and on-call work. Potential for…",
-      "url": "https://www.adzuna.com/details/5982323670?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-28T23:35:22Z",
-      "salary_min": 54920.18,
-      "salary_max": 54920.18,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "b67153fadfbc0b40"
     },
     {
       "id": "adzuna_5982311045",
@@ -2086,7 +1868,7 @@
         "lng": -79.0025
       },
       "description": "Job Title: Systems Administrator - CSfC Job Category: Information Technology Time Type: Full time Minimum Clearance Required to Start: TS/SCI Employee Type: Regular Percentage of Travel Required: Up to 10% Type of Travel: Local * * * The Opportunity: We are seeking a well rounded Systems…",
-      "url": "https://www.adzuna.com/land/ad/5981842464?se=etX03Qfs8RGs6pHCHepgOg&utm_medium=api&utm_source=4614dda1&v=1F4799EE0FEE8AA79F3AE0DDF5A2040DB43E9903",
+      "url": "https://www.adzuna.com/land/ad/5981842464?se=3M87NE_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=1F4799EE0FEE8AA79F3AE0DDF5A2040DB43E9903",
       "posted": "2026-11-28T09:13:42Z",
       "salary_min": 71500,
       "salary_max": 150200,
@@ -2644,7 +2426,7 @@
         "lng": -121.5
       },
       "description": "Network Engineer The Opportunity: A well-designed network is critical to move data and enable DoD to achieve their missions, but how can an organization make sure their network will fit their current and evolving needs? Crafting the right network, with the right equipment and software, requires a…",
-      "url": "https://www.adzuna.com/land/ad/5981615817?se=0mqg4Afs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=4193CC6021B8AD03460B8AC1551639113E433843",
+      "url": "https://www.adzuna.com/land/ad/5981615817?se=CkvWNk_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=4193CC6021B8AD03460B8AC1551639113E433843",
       "posted": "2026-11-28T03:54:33Z",
       "salary_min": 77600,
       "salary_max": 176000,
@@ -2788,7 +2570,7 @@
         "lng": -74.006
       },
       "description": "Cybersecurity Test Engineer, Junior The Opportunity: Collaborate with a team of creative problem solvers to test and evaluate systems through a Whitebox adversarial approach for the DoD in support of our Air Force clients. Work with systems that are assessed based on the NIST 800-53 Risk Management…",
-      "url": "https://www.adzuna.com/land/ad/5981466699?se=0ouHoQfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=6F475488C319E915C7D12D1A2A64C9E60790DEBB",
+      "url": "https://www.adzuna.com/land/ad/5981466699?se=1Oa6-07s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=6F475488C319E915C7D12D1A2A64C9E60790DEBB",
       "posted": "2026-11-28T02:12:29Z",
       "salary_min": 55200,
       "salary_max": 126000,
@@ -2860,7 +2642,7 @@
         "lng": -77.2
       },
       "description": "Sittercity is seeking a part-time IT Support Specialist to help power our online childcare marketplace. In this role, you’ll provide technical support for internal teams, troubleshoot software and system issues, and ensure tools run smoothly for our caregivers and families. You’ll assist with user…",
-      "url": "https://www.adzuna.com/land/ad/5981425318?se=uJxetQfs8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=DDC87F5A56B560D77094CBB1BAFA0D9BA5AA332B",
+      "url": "https://www.adzuna.com/land/ad/5981425318?se=TuBxDU_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=DDC87F5A56B560D77094CBB1BAFA0D9BA5AA332B",
       "posted": "2026-11-28T01:19:01Z",
       "salary_min": 82000,
       "salary_max": 112000,
@@ -2870,54 +2652,6 @@
         "IT"
       ],
       "fingerprint": "6843e343a84f6a24"
-    },
-    {
-      "id": "adzuna_5981353552",
-      "title": "Desktop Support",
-      "company": "TEKsystems",
-      "location": {
-        "display": "Mandan, Morton County",
-        "city": "Mandan",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Description Seeking Desktop Deployment Technicians to support a large-scale corporate device refresh project. Technicians will be responsible for replacing existing desktops and laptops with new equipment, configuring and deploying devices, connecting peripherals, and ensuring employees are fully…",
-      "url": "https://www.adzuna.com/details/5981353552?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-28T00:06:40Z",
-      "salary_min": 92851.52,
-      "salary_max": 92851.52,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "394cfa6f12c1503f"
-    },
-    {
-      "id": "adzuna_5981353553",
-      "title": "Desktop Support",
-      "company": "TEKsystems",
-      "location": {
-        "display": "Saint Paul Park, Washington County",
-        "city": "Saint Paul Park",
-        "state": "WA",
-        "remote": false,
-        "lat": 47.4,
-        "lng": -121.5
-      },
-      "description": "Description Seeking Desktop Deployment Technicians to support a large-scale corporate device refresh project. Technicians will be responsible for replacing existing desktops and laptops with new equipment, configuring and deploying devices, connecting peripherals, and ensuring employees are fully…",
-      "url": "https://www.adzuna.com/details/5981353553?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-28T00:06:40Z",
-      "salary_min": 71744.34,
-      "salary_max": 71744.34,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "731cc766775a5b43"
     },
     {
       "id": "adzuna_5981308592",
@@ -3233,6 +2967,102 @@
       "fingerprint": "7cf9a1a64c56feeb"
     },
     {
+      "id": "adzuna_5981250942",
+      "title": "Cloud/Azure Infrastructure Administrator",
+      "company": "KCI Technologies",
+      "location": {
+        "display": "San Antonio, Bexar County",
+        "city": "San Antonio",
+        "state": "TX",
+        "remote": false,
+        "lat": 29.4241,
+        "lng": -98.4936
+      },
+      "description": "Overview Join us as we Rise to the Challenge At KCI, we’re building an enduring community that provides unparalleled value to our employee-owners. We make our mark designing and delivering our world-class solutions, so we invest deeply in supporting and developing our team. We reward integrity and…",
+      "url": "https://www.adzuna.com/details/5981250942?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T22:22:26Z",
+      "salary_min": 67926.18,
+      "salary_max": 67926.18,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Infrastructure"
+      ],
+      "fingerprint": "505fb9380e3098f5"
+    },
+    {
+      "id": "adzuna_5981247312",
+      "title": "Health Information Technology Specialist West",
+      "company": "IQVIA",
+      "location": {
+        "display": "Minneapolis, Hennepin County",
+        "city": "Minneapolis",
+        "state": "MN",
+        "remote": false,
+        "lat": 44.9778,
+        "lng": -93.265
+      },
+      "description": "Health Information Technology Specialist Do you have a passion for harnessing technology to make a positive impact on patients’ lives? Do you have Electronic Healthcare Record (EHR) experience and are looking for a rewarding career path within the Health Information Technology field? We are excited…",
+      "url": "https://www.adzuna.com/details/5981247312?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T22:17:22Z",
+      "salary_min": 122643.05,
+      "salary_max": 122643.05,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "63457d0db89e9fae"
+    },
+    {
+      "id": "adzuna_5981247271",
+      "title": "Health Information Technology Specialist West",
+      "company": "IQVIA",
+      "location": {
+        "display": "Denver, Colorado",
+        "city": "Denver",
+        "state": "CO",
+        "remote": false,
+        "lat": 39.7392,
+        "lng": -104.9903
+      },
+      "description": "Health Information Technology Specialist Do you have a passion for harnessing technology to make a positive impact on patients’ lives? Do you have Electronic Healthcare Record (EHR) experience and are looking for a rewarding career path within the Health Information Technology field? We are excited…",
+      "url": "https://www.adzuna.com/details/5981247271?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T22:17:21Z",
+      "salary_min": 124051.34,
+      "salary_max": 124051.34,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "050af799a91ae49b"
+    },
+    {
+      "id": "adzuna_5981246772",
+      "title": "Experienced Embedded Software Engineer",
+      "company": "Boeing",
+      "location": {
+        "display": "Huntsville, Madison County",
+        "city": "Huntsville",
+        "state": "AL",
+        "remote": false,
+        "lat": 34.7304,
+        "lng": -86.5861
+      },
+      "description": "Experienced Embedded Software Engineer Company: The Boeing Company The Boeing Company has an exciting opportunity for an Experienced Embedded Software Engineer to support the ADaPS organization in Huntsville, AL. ADaPS (an organization of over 100 software engineers) supports programs across the…",
+      "url": "https://www.adzuna.com/details/5981246772?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T22:16:51Z",
+      "salary_min": 113652.7,
+      "salary_max": 113652.7,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "b768b608f29e74a9"
+    },
+    {
       "id": "adzuna_5981197948",
       "title": "Help Desk Technician",
       "company": "MSM Group North America Inc",
@@ -3257,30 +3087,6 @@
       "fingerprint": "85b84c1865cb3ac4"
     },
     {
-      "id": "adzuna_5981196528",
-      "title": "Systems and Network Administrator",
-      "company": "John F Martin & Sons LLC",
-      "location": {
-        "display": "Millbach Sprs, Lebanon County",
-        "city": "Millbach Sprs",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Systems & Network Administrator John F. Martin & Sons, LLC (JFM) Full-time, salaried | 6:00 a.m.–2:30 p.m. | On-site at multiple Pennsylvania locations Help keep JFM connected. One day you might troubleshoot Wi-Fi in a warehouse. The next, you could be working on a server upgrade or getting a…",
-      "url": "https://www.adzuna.com/details/5981196528?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T20:15:53Z",
-      "salary_min": 54752.57,
-      "salary_max": 54752.57,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "95d321f6265c79df"
-    },
-    {
       "id": "adzuna_5981196513",
       "title": "Systems and Network Administrator",
       "company": "John F Martin & Sons LLC",
@@ -3303,6 +3109,30 @@
         "IT"
       ],
       "fingerprint": "6ce0de1618f98b9b"
+    },
+    {
+      "id": "adzuna_5981196528",
+      "title": "Systems and Network Administrator",
+      "company": "John F Martin & Sons LLC",
+      "location": {
+        "display": "Millbach Sprs, Lebanon County",
+        "city": "Millbach Sprs",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Systems & Network Administrator John F. Martin & Sons, LLC (JFM) Full-time, salaried | 6:00 a.m.–2:30 p.m. | On-site at multiple Pennsylvania locations Help keep JFM connected. One day you might troubleshoot Wi-Fi in a warehouse. The next, you could be working on a server upgrade or getting a…",
+      "url": "https://www.adzuna.com/details/5981196528?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T20:15:53Z",
+      "salary_min": 54752.57,
+      "salary_max": 54752.57,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "95d321f6265c79df"
     },
     {
       "id": "adzuna_5981196426",
@@ -3389,7 +3219,7 @@
         "lng": -121.5
       },
       "description": "Job Description Network Engineer\\n The Opportunity: \\n \\n \\nA well-designed network is critical to move data and enable DoD to achieve their missions, but how can an organization make sure their network will fit their current and evolving needs? Crafting the right network, with the right equipment…",
-      "url": "https://www.adzuna.com/land/ad/5981120495?se=Po3y4Qfs8RG75cyZs4nzyg&utm_medium=api&utm_source=4614dda1&v=7BC3E4BC05F1376AC17AD437A2632D4950753867",
+      "url": "https://www.adzuna.com/land/ad/5981120495?se=Wp9OOE_s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=7BC3E4BC05F1376AC17AD437A2632D4950753867",
       "posted": "2026-11-27T17:32:09Z",
       "salary_min": 125633.13,
       "salary_max": 125633.13,
@@ -3594,30 +3424,6 @@
       "fingerprint": "bc265ff5de18f8ef"
     },
     {
-      "id": "adzuna_5981043784",
-      "title": "Risk Analyst I - InfoSec",
-      "company": "HealthAlliance of the Hudson Valley",
-      "location": {
-        "display": "Valhalla, Westchester County",
-        "city": "Valhalla",
-        "state": "NY",
-        "remote": false,
-        "lat": 41.0856,
-        "lng": -73.7776
-      },
-      "description": "NorthEast Provider Solutions Inc. · Info Technology-WMC Health Valhalla , NY Finance/Info Systems Full Time Day M-F 8:30a -5:00p Job Summary : The Risk Analyst I position within the Digital Transformation Information Services Information Security team is responsible for assisting in the design,…",
-      "url": "https://www.adzuna.com/details/5981043784?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:23:00Z",
-      "salary_min": 88635.38,
-      "salary_max": 88635.38,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "fd361347c3f3628b"
-    },
-    {
       "id": "adzuna_5981043767",
       "title": "IT Specialist",
       "company": "CyberCoders",
@@ -3688,442 +3494,6 @@
         "IT"
       ],
       "fingerprint": "639c77fab9a2350e"
-    },
-    {
-      "id": "adzuna_5981042654",
-      "title": "Software Engineer - QA Engineering & Tooling",
-      "company": "Apex Systems",
-      "location": {
-        "display": "San Mateo, San Mateo County",
-        "city": "San Mateo",
-        "state": "CA",
-        "remote": false,
-        "lat": 37.5735,
-        "lng": -122.3225
-      },
-      "description": "Software Engineer - QA Engineering & Tooling Job: 3058862 Job Description: Software Engineer - QA Engineering & Tooling Location: Foster City, CA (On-site) Alternate Location: San Diego, CA Role Overview A junior software engineering position is available to support the design and development of…",
-      "url": "https://www.adzuna.com/details/5981042654?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:21:31Z",
-      "salary_min": 90760.32,
-      "salary_max": 90760.32,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "cb7c5080cde92e79"
-    },
-    {
-      "id": "adzuna_5981042583",
-      "title": "IT Operations Engineer",
-      "company": "Harvard University",
-      "location": {
-        "display": "Somerville, Middlesex County",
-        "city": "Somerville",
-        "state": "NJ",
-        "remote": false,
-        "lat": 40.588,
-        "lng": -74.6874
-      },
-      "description": "Company Description By working at Harvard University, you join a vibrant community that advances Harvard's world-changing mission in meaningful ways, inspires innovation and collaboration, and builds skills and expertise. We are dedicated to creating a diverse and welcoming environment where…",
-      "url": "https://www.adzuna.com/details/5981042583?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:21:30Z",
-      "salary_min": 62427.22,
-      "salary_max": 62427.22,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "0c301fa8f7f5fea8"
-    },
-    {
-      "id": "adzuna_5981042527",
-      "title": "IT Cloud Engineer",
-      "company": "KForce",
-      "location": {
-        "display": "Kansas City, Jackson County",
-        "city": "Kansas City",
-        "state": "KS",
-        "remote": false,
-        "lat": 39.1142,
-        "lng": -94.6275
-      },
-      "description": "Description Kforce is looking for an IT Cloud Engineer in Kansas City, MO. Summary: The IT Cloud Engineer is responsible for building, automating, and operating cloud-based infrastructure and applications; delivering changes through infrastructure as code and CI/CD pipelines; monitoring system…",
-      "url": "https://www.adzuna.com/details/5981042527?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:21:28Z",
-      "salary_min": 89313.52,
-      "salary_max": 89313.52,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Infrastructure",
-        "Cloud"
-      ],
-      "fingerprint": "a0b9cc0f0819cb68"
-    },
-    {
-      "id": "adzuna_5981042278",
-      "title": "Medior SOC Analyst",
-      "company": "VANDERLANDE",
-      "location": {
-        "display": "Marietta, Cobb County",
-        "city": "Marietta",
-        "state": "GA",
-        "remote": false,
-        "lat": 33.9125,
-        "lng": -84.5572
-      },
-      "description": "Job Title Medior SOC Analyst Job Description Location: Marietta, GA | Hybrid Join Vanderlande’s Cyber Security team as a Medior Security Operations Center (SOC) Analyst , helping protect our global IT environment from evolving cybersecurity threats. You’ll investigate escalated incidents, analyze…",
-      "url": "https://www.adzuna.com/details/5981042278?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:21:05Z",
-      "salary_min": 85780.96,
-      "salary_max": 85780.96,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "04c6f6e403a4bb41"
-    },
-    {
-      "id": "adzuna_5981041258",
-      "title": "IT Analyst / Business Intelligence Analyst",
-      "company": "Robert Half",
-      "location": {
-        "display": "Romeoville, Will County",
-        "city": "Romeoville",
-        "state": "IL",
-        "remote": false,
-        "lat": 41.6404,
-        "lng": -88.0696
-      },
-      "description": "We are looking for an IT Analyst / Business Intelligence Analyst to join a team in Romeoville, Illinois in a contract-to-permanent capacity. This position combines business intelligence development with day-to-day technical support, making it a strong fit for someone who enjoys turning data into…",
-      "url": "https://www.adzuna.com/details/5981041258?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:59Z",
-      "salary_min": 76474.73,
-      "salary_max": 76474.73,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT",
-        "Data"
-      ],
-      "fingerprint": "d59f2248b8d03a9e"
-    },
-    {
-      "id": "adzuna_5981041192",
-      "title": "Information Security Analyst",
-      "company": "CGI",
-      "location": {
-        "display": "Knoxville, Knox County",
-        "city": "Knoxville",
-        "state": "TN",
-        "remote": false,
-        "lat": 35.9606,
-        "lng": -83.9207
-      },
-      "description": "Position Description: CGI Federal seeks an Information Security Analyst to ensure comprehensive compliance with NIST SP 800 53 controls across cloud based and on premises systems. This role requires hands on experience in understanding, implementing, and validating technical security controls, as…",
-      "url": "https://www.adzuna.com/details/5981041192?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:57Z",
-      "salary_min": 101802.05,
-      "salary_max": 101802.05,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "f0cc013e4ddc8de1"
-    },
-    {
-      "id": "adzuna_5981041139",
-      "title": "Mission Planning Cybersecurity Test Engineer SE3",
-      "company": "Odyssey Systems Consulting Group",
-      "location": {
-        "display": "Niceville, Okaloosa County",
-        "city": "Niceville",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Position Summary Odyssey has an exciting opportunity for a Mission Planning Cybersecurity Test Engineer SE3 supporting the 48 CTS/TGEB at Eglin AFB, FL. The selected candidate will support the Department of Defense cybersecurity community in planning and conducting Cybersecurity Developmental and…",
-      "url": "https://www.adzuna.com/details/5981041139?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:56Z",
-      "salary_min": 119465.57,
-      "salary_max": 119465.57,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "2ffca9e0fb336177"
-    },
-    {
-      "id": "adzuna_5981040996",
-      "title": "Information Security Engineer",
-      "company": "Watts Water Technologies",
-      "location": {
-        "display": "Andover, Essex County",
-        "city": "Andover",
-        "state": "NJ",
-        "remote": false,
-        "lat": 40.9614,
-        "lng": -74.7524
-      },
-      "description": "We’re Watts. Together, we’re reimagining the future of water. We feel proud every day about what we do. We're all part of the same crucial mission, no matter what function we support it's to provide safe, clean water for the world, and to protect our planet's most valuable resource. What we do: For…",
-      "url": "https://www.adzuna.com/details/5981040996?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:51Z",
-      "salary_min": 95008.93,
-      "salary_max": 95008.93,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "f2d30647039b0450"
-    },
-    {
-      "id": "adzuna_5981040965",
-      "title": "Security Engineer",
-      "company": "EY",
-      "location": {
-        "display": "Hoboken, Hudson County",
-        "city": "Hoboken",
-        "state": "NJ",
-        "remote": false,
-        "lat": 40.7445,
-        "lng": -74.0329
-      },
-      "description": "Job ID: 1459257333 Location: Hoboken, NJ, US, 07030 Salary: $109,300 - $185,900 Job Function: EY Technology Employer: EY Global Services Apply by: 2026-12-23 Company: EY At EY, we’re all in to shape your future with confidence. We’ll help you succeed in a globally connected powerhouse of diverse…",
-      "url": "https://www.adzuna.com/details/5981040965?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:47Z",
-      "salary_min": 121660.32,
-      "salary_max": 121660.32,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "616fb52f8ba63993"
-    },
-    {
-      "id": "adzuna_5981040832",
-      "title": "Cloud Security Engineer",
-      "company": "Deloitte",
-      "location": {
-        "display": "Arlington, Arlington County",
-        "city": "Arlington",
-        "state": "VA",
-        "remote": false,
-        "lat": 38.8816,
-        "lng": -77.091
-      },
-      "description": "Position Summary Cloud environments continue to transform how organizations operate, and securing those environments requires professionals who can design, implement, and strengthen controls across complex platforms. As a Cloud Security Engineer, you will help assess and enhance security across…",
-      "url": "https://www.adzuna.com/details/5981040832?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:38Z",
-      "salary_min": 91947.87,
-      "salary_max": 91947.87,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber",
-        "Cloud"
-      ],
-      "fingerprint": "b3e6c2acdeeb8930"
-    },
-    {
-      "id": "adzuna_5981040767",
-      "title": "Information Security Analyst",
-      "company": "Apex Systems",
-      "location": {
-        "display": "Richmond, Richmond County",
-        "city": "Richmond",
-        "state": "NY",
-        "remote": false,
-        "lat": 40.6982,
-        "lng": -73.8345
-      },
-      "description": "Information Security Analyst Job: 3058554 Job Description: Candidates must be U.S. citizens able to obtain and/or maintain a Department of Defense security clearance as a condition and continuation of employment. Information Security Analyst – Journeyman Location: Fort Lee, VA Schedule: Monday –…",
-      "url": "https://www.adzuna.com/details/5981040767?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:36Z",
-      "salary_min": 76808.39,
-      "salary_max": 76808.39,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "41e1b7655793173c"
-    },
-    {
-      "id": "adzuna_5981040783",
-      "title": "Associate Software Engineer",
-      "company": "ASRC Federal Holding Company",
-      "location": {
-        "display": "Moorestown, Burlington County",
-        "city": "Moorestown",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Job ID: 31191 Req ID: 6339 Location: 121 Whittendale Dr, Moorestown, NJ 08057, USA Posted: 2026-11-05 Job Family: Information Technology Job Function: Software Engineering Pay Type: Salary Education Level: Bachelor’s Degree ASRC Federal is a leading government contractor furthering missions in…",
-      "url": "https://www.adzuna.com/details/5981040783?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:36Z",
-      "salary_min": 100788.89,
-      "salary_max": 100788.89,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "c5f4aff5c46f2fd2"
-    },
-    {
-      "id": "adzuna_5981040703",
-      "title": "Network Edge Engineer",
-      "company": "Booz Allen Hamilton",
-      "location": {
-        "display": "Martinsburg, Berkeley County",
-        "city": "Martinsburg",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Network Edge Engineer The Opportunity: The Department of Veterans Affairs’ (VA) Network Operations Center ( NOC ) defends, manages, and monitors the network operating status and cybersecurity posture of the VA by providing day-to-day management, monitoring, operations, and configuration of T rus…",
-      "url": "https://www.adzuna.com/details/5981040703?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:30Z",
-      "salary_min": 127440.45,
-      "salary_max": 127440.45,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "cddef5720d9dedaf"
-    },
-    {
-      "id": "adzuna_5981040680",
-      "title": "Cybersecurity Analyst, Mid",
-      "company": "Booz Allen Hamilton",
-      "location": {
-        "display": "Rome, Oneida County",
-        "city": "Rome",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Cybersecurity Analyst, Mid The Opportunity: As a cyber mission specialist, you understand the value of hunt-forward operations, and you know that battles are won in the grey. At Booz Allen, you can use your cyberspace operations experience to create solutions that will be executed on a worldwide…",
-      "url": "https://www.adzuna.com/details/5981040680?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:29Z",
-      "salary_min": 98677.18,
-      "salary_max": 98677.18,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "e5983caf81ca7c9f"
-    },
-    {
-      "id": "adzuna_5981040495",
-      "title": "Cyber Security Vulnerability Management Analyst",
-      "company": "McKesson",
-      "location": {
-        "display": "Richmond, Richmond County",
-        "city": "Richmond",
-        "state": "NY",
-        "remote": false,
-        "lat": 40.6982,
-        "lng": -73.8345
-      },
-      "description": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible and affordable. Here, we focus on the health, happiness, and well-being of you and those we serve –…",
-      "url": "https://www.adzuna.com/details/5981040495?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:24Z",
-      "salary_min": 120831.38,
-      "salary_max": 120831.38,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "4a3236b11377b845"
-    },
-    {
-      "id": "adzuna_5981040488",
-      "title": "Security Engineer",
-      "company": "TKC Holdings",
-      "location": {
-        "display": "Saint Louis, Saint Louis County",
-        "city": "Saint Louis",
-        "state": "",
-        "remote": false,
-        "lat": 38.627,
-        "lng": -90.1994
-      },
-      "description": "Wage Rate $90,000-$120,000/yr Work Location Hybrid Overview TKC Holdings, Inc.—comprised of Trinity Services Group, Keefe Group, and Courtesy Products - is a mid market respected leader in the corrections and hospitality industries for more than 40 years. With thousands of team members across the…",
-      "url": "https://www.adzuna.com/details/5981040488?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:24Z",
-      "salary_min": 65536.69,
-      "salary_max": 65536.69,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "d4bef0a7a269d468"
-    },
-    {
-      "id": "adzuna_5981040311",
-      "title": "Cloud Engineer-Advisor (AWS)",
-      "company": "Fannie Mae",
-      "location": {
-        "display": "Plano, Collin County",
-        "city": "Plano",
-        "state": "TX",
-        "remote": false,
-        "lat": 33.0198,
-        "lng": -96.6989
-      },
-      "description": "Playing an essential role in the U.S. economy, Fannie Mae is foundational to housing finance. Here, your expertise can help fuel purpose-driven innovation that expands access to homeownership and affordable rental housing across the country. Join Fannie Mae to grow your career and help people find…",
-      "url": "https://www.adzuna.com/details/5981040311?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:20Z",
-      "salary_min": 117894.52,
-      "salary_max": 117894.52,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cloud"
-      ],
-      "fingerprint": "246a46325a3d6a8f"
-    },
-    {
-      "id": "adzuna_5981040244",
-      "title": "Cloud Engineer",
-      "company": "Progress Rail",
-      "location": {
-        "display": "Albertville, Marshall County",
-        "city": "Albertville",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Job Purpose The Cloud Engineer is responsible for designing, implementing, administering, and optimizing enterprise cloud and DevOps platforms that support application delivery, infrastructure automation, data services, and operational excellence. The role provides hands-on engineering and…",
-      "url": "https://www.adzuna.com/details/5981040244?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-27T14:19:18Z",
-      "salary_min": 96240.32,
-      "salary_max": 96240.32,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Infrastructure",
-        "Cloud"
-      ],
-      "fingerprint": "f2ca5916d494f93f"
     },
     {
       "id": "gh_stripe_8421091",
@@ -4450,7 +3820,7 @@
         "lng": -104.8319
       },
       "description": "RELOCATION ASSISTANCE: Relocation assistance may be available CLEARANCE REQUIRED FOR START: Yes CLEARANCE TYPE: Top Secret TRAVEL: Yes, 10% of the Time Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the…",
-      "url": "https://www.adzuna.com/land/ad/5980840026?se=Po3y4Qfs8RG75cyZs4nzyg&utm_medium=api&utm_source=4614dda1&v=C4C42BAAD3E8A1F416D641570E298677D4ADAB20",
+      "url": "https://www.adzuna.com/land/ad/5980840026?se=Wp9OOE_s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=C4C42BAAD3E8A1F416D641570E298677D4ADAB20",
       "posted": "2026-11-27T09:39:18Z",
       "salary_min": 91800,
       "salary_max": 137600,
@@ -4702,6 +4072,30 @@
       "fingerprint": "238da28cc634f5cb"
     },
     {
+      "id": "adzuna_5980797728",
+      "title": "Linux System Administrator",
+      "company": "System One",
+      "location": {
+        "display": "Cary, Wake County",
+        "city": "Cary",
+        "state": "NC",
+        "remote": false,
+        "lat": 35.7641,
+        "lng": -78.7786
+      },
+      "description": "Linux System Administrator Assignment Details Contract Length: 12 Months Work Location: 100% Remote Travel Requirement: Occasional travel to Dallas, TX (1-2 days annually) Pay range: $70 - $75/hour We are seeking an experienced Linux System Administrator. This is a 12-month engagement focused on…",
+      "url": "https://www.adzuna.com/details/5980797728?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T08:34:20Z",
+      "salary_min": 119230.65,
+      "salary_max": 119230.65,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "e649733286b1e85a"
+    },
+    {
       "id": "adzuna_5980797477",
       "title": "Full Stack Cloud Developer (AI/ML Integration)",
       "company": "St. George Tanaq Corporation",
@@ -4724,6 +4118,30 @@
         "Cloud"
       ],
       "fingerprint": "a07ef2af3696c5ac"
+    },
+    {
+      "id": "adzuna_5980796701",
+      "title": "Cybersecurity Monitoring & Response Analyst (Mid-Level)",
+      "company": "USAA",
+      "location": {
+        "display": "Charlotte, Mecklenburg County",
+        "city": "Charlotte",
+        "state": "NC",
+        "remote": false,
+        "lat": 35.2271,
+        "lng": -80.8431
+      },
+      "description": "San Antonio Home Office I Charlotte, NC - CENTS Colorado Springs Campus Plano Legacy Phoenix Campus (Main) Full time R0122479 Why USAA? At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek…",
+      "url": "https://www.adzuna.com/details/5980796701?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T08:33:14Z",
+      "salary_min": 123681.59,
+      "salary_max": 123681.59,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "69348db562d5a3ec"
     },
     {
       "id": "adzuna_5980795283",
@@ -4966,6 +4384,30 @@
       "fingerprint": "f4615409d2275ceb"
     },
     {
+      "id": "adzuna_5980791141",
+      "title": "Network Administrator",
+      "company": "Robert Half",
+      "location": {
+        "display": "Lansing, Ingham County",
+        "city": "Lansing",
+        "state": "MI",
+        "remote": false,
+        "lat": 42.7325,
+        "lng": -84.5555
+      },
+      "description": "Description We are looking for a Network Administrator to support and enhance enterprise network operations for a non-profit organization in Lansing, Michigan. This position centers on maintaining reliable connectivity across local and wide area environments, with a strong emphasis on data center…",
+      "url": "https://www.adzuna.com/details/5980791141?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T08:29:36Z",
+      "salary_min": 97924.77,
+      "salary_max": 97924.77,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "8048bd0d8e980941"
+    },
+    {
       "id": "adzuna_5980790385",
       "title": "Full Stack Cloud Developer (AI/ML Integration)",
       "company": "St. George Tanaq Corporation",
@@ -5012,6 +4454,30 @@
         "IT"
       ],
       "fingerprint": "4836d1af0ecaade5"
+    },
+    {
+      "id": "adzuna_5980787536",
+      "title": "Wireless Network Engineer",
+      "company": "System One",
+      "location": {
+        "display": "Bethesda, Montgomery County",
+        "city": "Bethesda",
+        "state": "PA",
+        "remote": false,
+        "lat": 40.6,
+        "lng": -77.2
+      },
+      "description": "Job Title: Wireless Network Engineer Location: Bethesda, Virginia Work Model: Onsite - onsite Security Clearance: Public Trust Responsibilities Leverage in-person and virtual connections to coordinate work actions, reducing the IT burden on NIH customers so they can focus on science. Contribute…",
+      "url": "https://www.adzuna.com/details/5980787536?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T08:28:24Z",
+      "salary_min": 125164.94,
+      "salary_max": 125164.94,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "1aaaf805f71a2979"
     },
     {
       "id": "adzuna_5980787568",
@@ -5278,6 +4744,30 @@
       "fingerprint": "b648b855ce8ac87a"
     },
     {
+      "id": "adzuna_5980777316",
+      "title": "Financial System Administrator (Shaw AFB)",
+      "company": "Na Oiwi Kane",
+      "location": {
+        "display": "Hoyt Heights, Sumter County",
+        "city": "Hoyt Heights",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Overview Job Title: Financial System Administrator Location: Sumter, SC Mano Lani LLC is looking for an IT Administrator / Financial System Administrator (FSA) to support the ACC Host Base Comptroller Squadron at Shaw AFB. In this role, you will serve as the sole on-site IT professional, ensuring…",
+      "url": "https://www.adzuna.com/details/5980777316?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T08:24:22Z",
+      "salary_min": 47605.44,
+      "salary_max": 47605.44,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "91c0d0675215cb84"
+    },
+    {
       "id": "adzuna_5980777064",
       "title": "Desktop Support Technician",
       "company": "Leidos",
@@ -5301,6 +4791,30 @@
         "IT"
       ],
       "fingerprint": "3295801a66f0ee4c"
+    },
+    {
+      "id": "adzuna_5980776218",
+      "title": "Cybersecurity Monitoring & Response Analyst (Mid-Level)",
+      "company": "USAA",
+      "location": {
+        "display": "Phoenix, Maricopa County",
+        "city": "Phoenix",
+        "state": "AZ",
+        "remote": false,
+        "lat": 33.4484,
+        "lng": -112.074
+      },
+      "description": "San Antonio Home Office I Charlotte, NC - CENTS Colorado Springs Campus Plano Legacy Phoenix Campus (Main) Full time R0122479 Why USAA? At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek…",
+      "url": "https://www.adzuna.com/details/5980776218?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-27T08:24:00Z",
+      "salary_min": 120001.56,
+      "salary_max": 120001.56,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "7b616e25cfdb8b0d"
     },
     {
       "id": "adzuna_5980775606",
@@ -7863,7 +7377,7 @@
         "lng": null
       },
       "description": "Vestwell is the financial technology company powering the new savings economy. The New York City-based fintech platform redefines how people save for the critical aspects of life across retirement, education, and healthcare savings needs. Today, Vestwell enables over 790,000 businesses and more…",
-      "url": "https://www.adzuna.com/land/ad/5980561087?se=9sX0Qwjs8RGs6pHCHepgOg&utm_medium=api&utm_source=4614dda1&v=967573B273D70A475CEEAA18F3927A2526BB64D9",
+      "url": "https://www.adzuna.com/land/ad/5980561087?se=2ve6k0_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=967573B273D70A475CEEAA18F3927A2526BB64D9",
       "posted": "2026-11-27T04:53:05Z",
       "salary_min": 95000,
       "salary_max": 110000,
@@ -7887,7 +7401,7 @@
         "lng": -86.5861
       },
       "description": "Leidos is dedicated to making the world a safer place. This starts with helping our customers in the Defense Industry achieve their critical missions. Our dedicated Defense Group employees are solving critical challenges across the globe. At Leidos, we deliver innovative solutions through the…",
-      "url": "https://www.adzuna.com/land/ad/5980554660?se=PkM2JAjs8RGs6pHCHepgOg&utm_medium=api&utm_source=4614dda1&v=A670C9A9B99901B0D4B12150B14E18D38E89C7BE",
+      "url": "https://www.adzuna.com/land/ad/5980554660?se=3P7FdU_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=A670C9A9B99901B0D4B12150B14E18D38E89C7BE",
       "posted": "2026-11-27T04:45:47Z",
       "salary_min": 87100,
       "salary_max": 157450,
@@ -7983,7 +7497,7 @@
         "lng": -77.4161
       },
       "description": "Job Title: Summer Intern, Cybersecurity, IT Department Location : Fully on-site in Glen Allen, VA 23060 (no remote option) Duration : 10-week paid summer internship (June-August) As a Cybersecurity Intern, you'll gain hands-on experience helping protect the company's systems, networks, and data.…",
-      "url": "https://www.adzuna.com/land/ad/5980531039?se=pAG5mwfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=5712A45A92789F4F3D99D74F3570DE1B6BB14E22",
+      "url": "https://www.adzuna.com/land/ad/5980531039?se=YroY9k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=5712A45A92789F4F3D99D74F3570DE1B6BB14E22",
       "posted": "2026-11-27T03:59:42Z",
       "salary_min": 37440,
       "salary_max": 37440,
@@ -8981,6 +8495,30 @@
       "fingerprint": "a66db5a230346448"
     },
     {
+      "id": "adzuna_5980304388",
+      "title": "Full Stack Cloud Developer (AI/ML Integration)",
+      "company": "St. George Tanaq Corporation",
+      "location": {
+        "display": "Helena, Lewis and Clark County",
+        "city": "Helena",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Full Stack Cloud Developer (AI/ML Integration) Fully Remote-United States Job Type Full-time Description Overview Tanaq Technical Services (TTS), a division of St. George Tanaq (SGT)Corporation, is an 8(a) Alaskan Native Small Business that specializes in delivering Enterprise Integrated Technology…",
+      "url": "https://www.adzuna.com/details/5980304388?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-26T23:10:46Z",
+      "salary_min": 99873.69,
+      "salary_max": 99873.69,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cloud"
+      ],
+      "fingerprint": "2e94eda9dcb9f521"
+    },
+    {
       "id": "adzuna_5980293116",
       "title": "IT - Technology Specialist - IT Service, Support and Operations | Cloud Platform | Azure API Gateway",
       "company": "Cloudspace LLC",
@@ -9005,126 +8543,6 @@
       "fingerprint": "1e346c125bfeccd5"
     },
     {
-      "id": "adzuna_5980245637",
-      "title": "Information Security Analyst",
-      "company": "Harvard University",
-      "location": {
-        "display": "Boston, Suffolk County",
-        "city": "Boston",
-        "state": "MA",
-        "remote": false,
-        "lat": 42.3601,
-        "lng": -71.0589
-      },
-      "description": "Company Description By working at Harvard University, you join a vibrant community that advances Harvard's world-changing mission in meaningful ways, inspires innovation and collaboration, and builds skills and expertise. We are dedicated to creating a diverse and welcoming environment where…",
-      "url": "https://www.adzuna.com/details/5980245637?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T22:20:34Z",
-      "salary_min": 76623.22,
-      "salary_max": 76623.22,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "814431b0597cb6d9"
-    },
-    {
-      "id": "adzuna_5980244977",
-      "title": "Information Security Analyst",
-      "company": "CGI",
-      "location": {
-        "display": "Lafayette, Lafayette Parish",
-        "city": "Lafayette",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Position Description: CGI Federal seeks an Information Security Analyst to ensure comprehensive compliance with NIST SP 800 53 controls across cloud based and on premises systems. This role requires hands on experience in understanding, implementing, and validating technical security controls, as…",
-      "url": "https://www.adzuna.com/details/5980244977?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T22:20:06Z",
-      "salary_min": 100801.39,
-      "salary_max": 100801.39,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "f2d6b1bca538b2e4"
-    },
-    {
-      "id": "adzuna_5980243276",
-      "title": "Associate Software Engineer, Core Infrastructure - Moveworks",
-      "company": "Moveworks",
-      "location": {
-        "display": "Mountain View, Santa Clara County",
-        "city": "Mountain View",
-        "state": "CA",
-        "remote": false,
-        "lat": 37.3861,
-        "lng": -122.0839
-      },
-      "description": "Company Description It all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers,…",
-      "url": "https://www.adzuna.com/details/5980243276?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T22:19:24Z",
-      "salary_min": 110096,
-      "salary_max": 110096,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "5435e70342ff72f8"
-    },
-    {
-      "id": "adzuna_5980240218",
-      "title": "Risk Data Scientist",
-      "company": "Regions Financial",
-      "location": {
-        "display": "Atlanta, Fulton County",
-        "city": "Atlanta",
-        "state": "GA",
-        "remote": false,
-        "lat": 33.749,
-        "lng": -84.388
-      },
-      "description": "Thank you for your interest in a career at Regions. At Regions, we believe associates deserve more than just a job. We believe in offering performance-driven individuals a place where they can build a career a place to expect more opportunities. If you are focused on results, dedicated to quality,…",
-      "url": "https://www.adzuna.com/details/5980240218?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T22:18:10Z",
-      "salary_min": 119290.24,
-      "salary_max": 119290.24,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "AI/ML"
-      ],
-      "fingerprint": "07b34a6c2b33b525"
-    },
-    {
-      "id": "adzuna_5980238609",
-      "title": "Business Intelligence - Health Data Analyst-133-2008",
-      "company": "CommunityCare",
-      "location": {
-        "display": "Tulsa, Tulsa County",
-        "city": "Tulsa",
-        "state": "OK",
-        "remote": false,
-        "lat": 36.154,
-        "lng": -95.9928
-      },
-      "description": "Job ID: 6640 Req ID: 1108 Location: Tulsa, OK, USA Posted: 2026-11-23 Job Family: Commercial Pay Type: Salary JOB SUMMARY: The Analyst provides analytical support for all departments, including analysis, pricing, capitation, network and provider specific reporting. Analytical support includes…",
-      "url": "https://www.adzuna.com/details/5980238609?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T22:17:07Z",
-      "salary_min": 86253.47,
-      "salary_max": 86253.47,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Data"
-      ],
-      "fingerprint": "3c475d9d9f2df272"
-    },
-    {
       "id": "adzuna_5980237360",
       "title": "Desktop Support",
       "company": "TEKsystems",
@@ -9147,30 +8565,6 @@
         "IT"
       ],
       "fingerprint": "f63619fb940e9270"
-    },
-    {
-      "id": "adzuna_5980237327",
-      "title": "Business Intelligence Analyst",
-      "company": "Lands' End",
-      "location": {
-        "display": "Dodgeville, Iowa County",
-        "city": "Dodgeville",
-        "state": "IA",
-        "remote": false,
-        "lat": 42.1,
-        "lng": -93.5
-      },
-      "description": "As a Business Intelligence Analyst, you will be responsible for designing, building, and maintaining reports and dashboards that provide actionable insights to drive operational and financial decision-making. You will work closely with cross-functional teams to gather and analyze business…",
-      "url": "https://www.adzuna.com/details/5980237327?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T22:16:19Z",
-      "salary_min": 88933.59,
-      "salary_max": 88933.59,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Data"
-      ],
-      "fingerprint": "49cfd4c4c454fce6"
     },
     {
       "id": "adzuna_5980215391",
@@ -9294,54 +8688,6 @@
       "fingerprint": "487325b9eb75e39e"
     },
     {
-      "id": "adzuna_5979987069",
-      "title": "Information Security Analyst",
-      "company": "TE connectivity",
-      "location": {
-        "display": "Boston, Suffolk County",
-        "city": "Boston",
-        "state": "MA",
-        "remote": false,
-        "lat": 42.3601,
-        "lng": -71.0589
-      },
-      "description": "Intitulé de l'annonce de poste: INFORMATION SECURITY ANALYST Code du poste: 30003835 Business Unit: GLOBAL AUTOMOTIVE (10002006) Localisation du poste: AUT Tangier Manufacturing 3 (TM2) Bande/Niveau: 5 Responsable d’embauche: ABDELMONEIM KHARCHOUCH Recruteur: Benallah Sara Option de…",
-      "url": "https://www.adzuna.com/details/5979987069?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T14:22:53Z",
-      "salary_min": 57338.09,
-      "salary_max": 57338.09,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "fd3870cf125357a1"
-    },
-    {
-      "id": "adzuna_5979982985",
-      "title": "Systems Engineer",
-      "company": "Peraton Corporation",
-      "location": {
-        "display": "Springfield, Fairfax County",
-        "city": "Springfield",
-        "state": "VA",
-        "remote": false,
-        "lat": 38.7797,
-        "lng": -77.1866
-      },
-      "description": "Peraton Overview Peraton is a next-generation national security company that drives missions of consequence spanning the globe and extending to the farthest reaches of the galaxy. As the world’s leading mission capability integrator and transformative enterprise IT provider, we deliver trusted,…",
-      "url": "https://www.adzuna.com/details/5979982985?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T14:21:27Z",
-      "salary_min": 121006.09,
-      "salary_max": 121006.09,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "5ab200a5cd72bd35"
-    },
-    {
       "id": "adzuna_5979981744",
       "title": "Associate Software Engineer - Pathway (June 2027 & January 2027)",
       "company": "National Oilwell Varco",
@@ -9364,54 +8710,6 @@
         "Software"
       ],
       "fingerprint": "9e63debbd3830532"
-    },
-    {
-      "id": "adzuna_5979980067",
-      "title": "Business Intelligence Analyst",
-      "company": "Robert Half",
-      "location": {
-        "display": "Austin, Travis County",
-        "city": "Austin",
-        "state": "TX",
-        "remote": false,
-        "lat": 30.2672,
-        "lng": -97.7431
-      },
-      "description": "Robert Half is actively partnering with an Austin-based client to identify a BI Analyst (contract). In this role, you will support enterprise reporting, analytics, and self-service business intelligence initiatives. This role will work closely with business stakeholders and technical teams to…",
-      "url": "https://www.adzuna.com/details/5979980067?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T14:20:24Z",
-      "salary_min": 92003.65,
-      "salary_max": 92003.65,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Data"
-      ],
-      "fingerprint": "d7b6552b9b559951"
-    },
-    {
-      "id": "adzuna_5979978211",
-      "title": "Business Intelligence Analyst – Power BI",
-      "company": "Apex Systems",
-      "location": {
-        "display": "Washington, Tazewell County",
-        "city": "Washington",
-        "state": "WA",
-        "remote": false,
-        "lat": 47.4,
-        "lng": -121.5
-      },
-      "description": "Business Intelligence Analyst – Power BI Job: 3048341 Job Description: Candidates must be U.S. citizens able to obtain and/or maintain a Department of Defense security clearance as a condition and continuation of employment. Business Intelligence Analyst – Power BI Location: Washington, D.C.…",
-      "url": "https://www.adzuna.com/details/5979978211?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T14:19:57Z",
-      "salary_min": 68159.59,
-      "salary_max": 68159.59,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Data"
-      ],
-      "fingerprint": "0da2583344010ebf"
     },
     {
       "id": "adzuna_5979976408",
@@ -9460,31 +8758,6 @@
         "IT"
       ],
       "fingerprint": "0962b441d4b49ee5"
-    },
-    {
-      "id": "adzuna_5979846454",
-      "title": "IT Intern - Software Development Platform Engineer",
-      "company": "Waters",
-      "location": {
-        "display": "Milford, Worcester County",
-        "city": "Milford",
-        "state": "MA",
-        "remote": false,
-        "lat": 42.1511,
-        "lng": -71.5274
-      },
-      "description": "Waters Corporation is always looking to hire outstanding future talent for our company. The Information Technology / Software Development Platform team is looking to hire a summer intern out of our Milford MA office (hybrid/remote). This internship is a phenomenal opportunity to gain real-world…",
-      "url": "https://www.adzuna.com/details/5979846454?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-26T11:33:06Z",
-      "salary_min": 96902.87,
-      "salary_max": 96902.87,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT",
-        "Infrastructure"
-      ],
-      "fingerprint": "410ccc1207e3f9a2"
     },
     {
       "id": "adzuna_5979844195",
@@ -9607,6 +8880,30 @@
       "fingerprint": "a26451d63ba09d8d"
     },
     {
+      "id": "adzuna_5979818706",
+      "title": "Cyber Security Vulnerability Management Analyst",
+      "company": "McKesson",
+      "location": {
+        "display": "Richmond, Richmond County",
+        "city": "Richmond",
+        "state": "NY",
+        "remote": false,
+        "lat": 40.6982,
+        "lng": -73.8345
+      },
+      "description": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible and affordable. Here, we focus on the health, happiness, and well-being of you and those we serve –…",
+      "url": "https://www.adzuna.com/details/5979818706?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-26T10:50:15Z",
+      "salary_min": 97500,
+      "salary_max": 162500,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "4a3236b11377b845"
+    },
+    {
       "id": "adzuna_5979814062",
       "title": "Data Scientist",
       "company": "Guidehouse",
@@ -9715,7 +9012,7 @@
         "lng": -76.6681
       },
       "description": "RELOCATION ASSISTANCE: No relocation assistance available CLEARANCE REQUIRED FOR START: No CLEARANCE TYPE: Secret TRAVEL: Yes, 10% of the Time Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world…",
-      "url": "https://www.adzuna.com/land/ad/5979801215?se=pAG5mwfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=C2D8A5EF0401349E054FE0D43A42AD28368EE98B",
+      "url": "https://www.adzuna.com/land/ad/5979801215?se=YroY9k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=C2D8A5EF0401349E054FE0D43A42AD28368EE98B",
       "posted": "2026-11-26T10:22:17Z",
       "salary_min": 53040,
       "salary_max": 64480,
@@ -9763,7 +9060,7 @@
         "lng": -87.6298
       },
       "description": "FreeWheel, a Comcast company, provides comprehensive ad platforms for publishers, advertisers, and media buyers. Powered by premium video content, robust data, and advanced technology, we’re making it easier for buyers and sellers to transact across all screens, data types, and sales channels. As a…",
-      "url": "https://www.adzuna.com/land/ad/5979755536?se=AIVUAgjs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=A38993B7F9A28487A11962B31E9ADF3391CE4317",
+      "url": "https://www.adzuna.com/land/ad/5979755536?se=Zkp5Vk_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=A38993B7F9A28487A11962B31E9ADF3391CE4317",
       "posted": "2026-11-26T08:58:12Z",
       "salary_min": 111649,
       "salary_max": 167474,
@@ -9967,6 +9264,30 @@
       "fingerprint": "0a4b988b2b1d90c2"
     },
     {
+      "id": "adzuna_5979720425",
+      "title": "PC Support Tech",
+      "company": "TEKsystems",
+      "location": {
+        "display": "Park, Lake County",
+        "city": "Park",
+        "state": "IN",
+        "remote": false,
+        "lat": 40.1938,
+        "lng": -85.1963
+      },
+      "description": "Description We are seeking a detail-oriented PC Technician to support IT warehouse operations, hardware deployment activities, and end-user technology lifecycle management. This role is responsible for preparing, deploying, tracking, and recovering IT assets while ensuring employees receive the…",
+      "url": "https://www.adzuna.com/details/5979720425?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-26T08:38:00Z",
+      "salary_min": 76388.14,
+      "salary_max": 76388.14,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "8645f67b34766001"
+    },
+    {
       "id": "adzuna_5979719731",
       "title": "Help Desk/Desktop Support Analyst",
       "company": "Robert Half",
@@ -10037,6 +9358,30 @@
         "Data"
       ],
       "fingerprint": "4da8d6928c0d6ecb"
+    },
+    {
+      "id": "adzuna_5979715063",
+      "title": "IT Helpdesk Technician",
+      "company": "TEKsystems",
+      "location": {
+        "display": "Alcoa, Blount County",
+        "city": "Alcoa",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Description The IT Help Desk Technician will serve as the primary intake point for IT support tickets across MPLN's approximately 55-60 users. Responsibilities include: Own and monitor inbound support tickets Resolve the majority of general IT/help desk issues Route specialized issues to: Systems…",
+      "url": "https://www.adzuna.com/details/5979715063?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-26T08:33:44Z",
+      "salary_min": 63017.54,
+      "salary_max": 63017.54,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "abd77580e8c9a3bf"
     },
     {
       "id": "adzuna_5979713829",
@@ -11732,7 +11077,7 @@
         "lng": null
       },
       "description": "Details: Who we are Founded in 1987, Stefanini has been helping midsize, large and global enterprises increase the efficiency of their IT operations while also helping them leverage information technology to empower their businesses. Our offers include efficient, cost-reducing and effective…",
-      "url": "https://www.adzuna.com/land/ad/5979518523?se=oj44qgfs8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=79C3E47A42692FDC9D95C0CF4DEF4560CCBE01AE",
+      "url": "https://www.adzuna.com/land/ad/5979518523?se=nF26A0_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=79C3E47A42692FDC9D95C0CF4DEF4560CCBE01AE",
       "posted": "2026-11-26T06:34:22Z",
       "salary_min": 73757.23,
       "salary_max": 73757.23,
@@ -11756,7 +11101,7 @@
         "lng": null
       },
       "description": "NGEN is the largest IT services program for the Navy. Under the Service Management, Integration, and Transport (SMIT) portion of NGEN, the Leidos team will deliver the core backbone of the Navy-Marine Corps Intranet, including cybersecurity services, network operations, service desk, and data…",
-      "url": "https://www.adzuna.com/land/ad/5979515040?se=Yh3kwwfs8RGyt9F-0IkFow&utm_medium=api&utm_source=4614dda1&v=5700306A0604816DD543B3BFEE91B32588BA78F0",
+      "url": "https://www.adzuna.com/land/ad/5979515040?se=duyxG0_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=5700306A0604816DD543B3BFEE91B32588BA78F0",
       "posted": "2026-11-26T06:33:24Z",
       "salary_min": 50700,
       "salary_max": 91650,
@@ -11791,6 +11136,30 @@
         "IT"
       ],
       "fingerprint": "26116b0febb99549"
+    },
+    {
+      "id": "adzuna_5979501498",
+      "title": "Business Intelligence Analyst",
+      "company": "Lands' End",
+      "location": {
+        "display": "Dodgeville, Iowa County",
+        "city": "Dodgeville",
+        "state": "IA",
+        "remote": false,
+        "lat": 42.1,
+        "lng": -93.5
+      },
+      "description": "As a Business Intelligence Analyst, you will be responsible for designing, building, and maintaining reports and dashboards that provide actionable insights to drive operational and financial decision-making. You will work closely with cross-functional teams to gather and analyze business…",
+      "url": "https://www.adzuna.com/details/5979501498?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-26T06:24:56Z",
+      "salary_min": 112099.59,
+      "salary_max": 112099.59,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Data"
+      ],
+      "fingerprint": "49cfd4c4c454fce6"
     },
     {
       "id": "adzuna_5979499087",
@@ -12316,7 +11685,7 @@
         "lng": -118.4119
       },
       "description": "Job Description Who we are Founded in 1987, Stefanini has been helping midsize, large and global enterprises increase the efficiency of their IT operations while also helping them leverage information technology to empower their businesses. Our offers include efficient, cost-reducing and effective…",
-      "url": "https://www.adzuna.com/land/ad/5979415383?se=oj44qgfs8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=82CA881EEAF61237370626EA1267F849A283077E",
+      "url": "https://www.adzuna.com/land/ad/5979415383?se=nF26A0_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=82CA881EEAF61237370626EA1267F849A283077E",
       "posted": "2026-11-26T05:21:05Z",
       "salary_min": 78743.16,
       "salary_max": 78743.16,
@@ -12532,7 +11901,7 @@
         "lng": -104.8214
       },
       "description": "Type of Requisition: Regular Clearance Level Must Currently Possess: Top Secret/SCI Clearance Level Must Be Able to Obtain: Top Secret SCI Polygraph Public Trust/Other Required: None Job Family: Cyber and IT Risk Management Job Qualifications: Skills: Intelligence, Intelligence Collection,…",
-      "url": "https://www.adzuna.com/land/ad/5979227248?se=QhRXogfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=64E8AE9FC6C0E6CCA3F2C7EEE258943794B5707E",
+      "url": "https://www.adzuna.com/land/ad/5979227248?se=hsdo_E7s8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=64E8AE9FC6C0E6CCA3F2C7EEE258943794B5707E",
       "posted": "2026-11-26T02:04:01Z",
       "salary_min": 94520,
       "salary_max": 127880,
@@ -13301,7 +12670,7 @@
         "lng": -84.388
       },
       "description": "Job Description Remote | Contract | Cloud Infrastructure \\n Get paid to record about an hour of the real work you already do in AWS or Google Cloud. \\n We're looking for experienced cloud engineers, DevOps/SRE practitioners, and solutions architects to record themselves doing genuine, professional…",
-      "url": "https://www.adzuna.com/land/ad/5978908226?se=hjkG5Afs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=B2BF81626A867E31CB87F3F49AB9CEB84924FDE2",
+      "url": "https://www.adzuna.com/land/ad/5978908226?se=lGdtOk_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=B2BF81626A867E31CB87F3F49AB9CEB84924FDE2",
       "posted": "2026-11-25T19:23:52Z",
       "salary_min": 65621.18,
       "salary_max": 65621.18,
@@ -13325,7 +12694,7 @@
         "lng": -84.388
       },
       "description": "Job Description Remote | Contract | Cloud Infrastructure \\n Get paid to record about an hour of the real work you already do in AWS or Google Cloud. \\n We're looking for experienced cloud engineers, DevOps/SRE practitioners, and solutions architects to record themselves doing genuine, professional…",
-      "url": "https://www.adzuna.com/land/ad/5978906072?se=OL2R5gfs8RGyt9F-0IkFow&utm_medium=api&utm_source=4614dda1&v=217AF17B64A18D2269AD1872ADE107BE3AA967FA",
+      "url": "https://www.adzuna.com/land/ad/5978906072?se=aGSVPE_s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=217AF17B64A18D2269AD1872ADE107BE3AA967FA",
       "posted": "2026-11-25T19:14:54Z",
       "salary_min": 66536.69,
       "salary_max": 66536.69,
@@ -13870,31 +13239,6 @@
       "fingerprint": "ace9b6eba524cda7"
     },
     {
-      "id": "gh_zscaler_5277840007",
-      "title": "Detection Analyst",
-      "company": "Zscaler",
-      "location": {
-        "display": "USA - Update Location",
-        "city": "USA - Update Location",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location.…",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5277840007",
-      "posted": "2026-11-25T11:04:55-05:00",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Greenhouse",
-      "federal": false,
-      "categories": [
-        "Cyber",
-        "Cloud"
-      ],
-      "fingerprint": "6bfb737fc8cf88d5"
-    },
-    {
       "id": "gh_zscaler_5219486007",
       "title": "Detection Analyst",
       "company": "Zscaler",
@@ -13918,6 +13262,31 @@
         "Cloud"
       ],
       "fingerprint": "f5a7d4de41208daa"
+    },
+    {
+      "id": "gh_zscaler_5277840007",
+      "title": "Detection Analyst",
+      "company": "Zscaler",
+      "location": {
+        "display": "USA - Update Location",
+        "city": "USA - Update Location",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location.…",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5277840007",
+      "posted": "2026-11-25T11:04:55-05:00",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Greenhouse",
+      "federal": false,
+      "categories": [
+        "Cyber",
+        "Cloud"
+      ],
+      "fingerprint": "6bfb737fc8cf88d5"
     },
     {
       "id": "gh_zscaler_5263563007",
@@ -13970,7 +13339,7 @@
       "fingerprint": "2eae9ad35e2643ff"
     },
     {
-      "id": "gh_zscaler_5210010007",
+      "id": "gh_zscaler_5123489007",
       "title": "Escalation Engineer - ZIA/ZPA",
       "company": "Zscaler",
       "location": {
@@ -13982,7 +13351,7 @@
         "lng": null
       },
       "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location.…",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007",
       "posted": "2026-11-25T11:04:55-05:00",
       "salary_min": null,
       "salary_max": null,
@@ -14715,7 +14084,7 @@
         "lng": -86.5861
       },
       "description": "Compass is looking for a motivated individual to provide operational services to the Intelligence Community (IC), the Department of War (DoW), and Federal communities. Our goal is to hire talented and passionate team members who desire to grow their skill sets, as well as the reputation of the…",
-      "url": "https://www.adzuna.com/land/ad/5978420502?se=gNfhEAjs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=43CEEF36875F3F5A5E620BA6E8AC831BF0D90C98",
+      "url": "https://www.adzuna.com/land/ad/5978420502?se=hMTiY0_s8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=43CEEF36875F3F5A5E620BA6E8AC831BF0D90C98",
       "posted": "2026-11-25T08:45:31Z",
       "salary_min": 117200,
       "salary_max": 241800,
@@ -16805,7 +16174,7 @@
         "lng": -77.091
       },
       "description": "Electronic Warfare (EW) is a growing enterprise - protecting the warfighter and our national security against ever-adapting threats. Our division currently has an exciting opportunity for a Software Engineer Intern to perform design, development, and hardware/software integration in Arlington, VA…",
-      "url": "https://www.adzuna.com/land/ad/5978143110?se=7o4HPgjs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=F9FD31418D89D72AEE3AFBDE2DACF03B41244B2D",
+      "url": "https://www.adzuna.com/land/ad/5978143110?se=7lkTjk_s8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=F9FD31418D89D72AEE3AFBDE2DACF03B41244B2D",
       "posted": "2026-11-25T04:18:35Z",
       "salary_min": 48100,
       "salary_max": 86950,
@@ -16902,7 +16271,7 @@
         "lng": -111.94
       },
       "description": "Job Profile: IT Helpdesk Coordinator 2 Non-Exempt Job Family: IT Support Services Time Type: Full time Apply before 11:59 PM Arizona time the day before the posted End Date. Minimum Qualifications: High School Diploma and two-years (2) experience appropriate to the area of assignment/field; OR, Any…",
-      "url": "https://www.adzuna.com/land/ad/5978104328?se=yr6ovgfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=2DAC4D795FBEB05B447F93E4DBBDAC8CFB88A870",
+      "url": "https://www.adzuna.com/land/ad/5978104328?se=dIsoF0_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=2DAC4D795FBEB05B447F93E4DBBDAC8CFB88A870",
       "posted": "2026-11-25T03:21:04Z",
       "salary_min": 41600,
       "salary_max": 46592,
@@ -17095,7 +16464,7 @@
         "lng": -90.1994
       },
       "description": "At Accenture Federal Services, nothing matters more than helping the US federal government make the nation stronger and safer and life better for people. Our 13,000 people are united in a shared purpose to pursue the limitless potential of technology and ingenuity for clients across defense,…",
-      "url": "https://www.adzuna.com/land/ad/5977992588?se=wH-pwAfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=05ACF0BF1780B6B767D40CD4E1D81B30C24DCD00",
+      "url": "https://www.adzuna.com/land/ad/5977992588?se=JLvxGE_s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=05ACF0BF1780B6B767D40CD4E1D81B30C24DCD00",
       "posted": "2026-11-25T01:54:48Z",
       "salary_min": 65900,
       "salary_max": 162400,
@@ -17216,7 +16585,7 @@
         "lng": null
       },
       "description": "Join a collaborative IT team where your technical expertise and problem-solving skills will help drive exceptional support experiences. In this role, you'll serve as a trusted technical resource, managing escalated Helpdesk tickets, partnering with vendors and colleagues to resolve complex issues,…",
-      "url": "https://www.adzuna.com/land/ad/5977979510?se=yr6ovgfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=81072CE2C79288A2647CB24D7701C23674E47718",
+      "url": "https://www.adzuna.com/land/ad/5977979510?se=dIsoF0_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=81072CE2C79288A2647CB24D7701C23674E47718",
       "posted": "2026-11-25T01:21:57Z",
       "salary_min": 51212.19,
       "salary_max": 51212.19,
@@ -17240,7 +16609,7 @@
         "lng": null
       },
       "description": "As the largest provider of IT services, Leidos develops and sustains large data and technology infrastructures and integrates complex IT systems a number of US federal agencies as well as international agencies. Leidos currently has intern positions supporting a DoD Biometrics program located in…",
-      "url": "https://www.adzuna.com/land/ad/5977898925?se=pAG5mwfs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=3E1B97EFCD397497CA7303535F45B20EEA1C2FFF",
+      "url": "https://www.adzuna.com/land/ad/5977898925?se=YroY9k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=3E1B97EFCD397497CA7303535F45B20EEA1C2FFF",
       "posted": "2026-11-25T01:03:16Z",
       "salary_min": 48100,
       "salary_max": 86950,
@@ -18673,28 +18042,28 @@
       "fingerprint": "d8f9a5e5593b7360"
     },
     {
-      "id": "adzuna_5977646310",
-      "title": "Desktop Support Technician",
-      "company": "TEKsystems",
+      "id": "adzuna_5977603256",
+      "title": "IT Support Supervisor",
+      "company": "Dobbs Equipment",
       "location": {
-        "display": "Kongiganak, Bethel",
-        "city": "Kongiganak",
-        "state": "",
+        "display": "Riverview, Hillsborough County",
+        "city": "Riverview",
+        "state": "FL",
         "remote": false,
-        "lat": null,
-        "lng": null
+        "lat": 27.872,
+        "lng": -82.4388
       },
-      "description": "Overview We are seeking a customer-focused Desktop Support Technician to provide technical support for end users in a fast-paced enterprise environment. This individual will be responsible for troubleshooting hardware, software, operating system, and connectivity issues while delivering exceptional…",
-      "url": "https://www.adzuna.com/details/5977646310?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-24T19:55:19Z",
-      "salary_min": 80066.38,
-      "salary_max": 80066.38,
+      "description": "Summary of Primary Functions : The IT Support Supervisor leads the IT Support team at Dobbs Equipment, with the IT Specialists reporting directly to this position. Building on the core IT Support Specialist role, the Supervisor manages the team's people, priorities and performance, owns the health…",
+      "url": "https://www.adzuna.com/details/5977603256?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-24T18:38:26Z",
+      "salary_min": 70201.19,
+      "salary_max": 70201.19,
       "source": "Adzuna",
       "federal": false,
       "categories": [
         "IT"
       ],
-      "fingerprint": "0ae906fce6363631"
+      "fingerprint": "0f0da994e422abd1"
     },
     {
       "id": "adzuna_5977601310",
@@ -19021,7 +18390,7 @@
         "lng": null
       },
       "description": "Job Description \\n \\n \\n \\n \\n \\n \\n Position Title\\n \\n \\n \\n \\n \\n \\n \\n Executive Support Technician (white glove-mobility-AV)\\n \\n \\n \\n Liberty Hospital\\n \\n Position Summary / Career Interest:The Executive Support Technician I will provide best-in-class (\"white glove\") IT support to our…",
-      "url": "https://www.adzuna.com/land/ad/5977314640?se=WDTqxAfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=57BD24DBE457D0B1150D1A58ED48344E50ABCCE7",
+      "url": "https://www.adzuna.com/land/ad/5977314640?se=kgftHE_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=57BD24DBE457D0B1150D1A58ED48344E50ABCCE7",
       "posted": "2026-11-24T11:19:53Z",
       "salary_min": 48699.11,
       "salary_max": 48699.11,
@@ -19166,7 +18535,7 @@
         "lng": -77.2
       },
       "description": "Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: NACI (T1) Job Family: Technical Support Services Job Qualifications: Skills: 1st Line Support, Bomgar, Help Desk Support, Technical Support,…",
-      "url": "https://www.adzuna.com/land/ad/5977171494?se=2t4Brgfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=DDE6D902E5F36F5B438F59B104846D52D9269D1F",
+      "url": "https://www.adzuna.com/land/ad/5977171494?se=njdFBk_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=DDE6D902E5F36F5B438F59B104846D52D9269D1F",
       "posted": "2026-11-24T08:26:07Z",
       "salary_min": 53310,
       "salary_max": 71635,
@@ -19334,7 +18703,7 @@
         "lng": -104.8214
       },
       "description": "RELOCATION ASSISTANCE: Relocation assistance may be available CLEARANCE REQUIRED FOR START: No CLEARANCE TYPE: Secret TRAVEL: No Description At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for…",
-      "url": "https://www.adzuna.com/land/ad/5977088125?se=krowRQjs8RGs6pHCHepgOg&utm_medium=api&utm_source=4614dda1&v=F00DE3E7D3DAD715A907B61180236762B8E91789",
+      "url": "https://www.adzuna.com/land/ad/5977088125?se=SFQDlU_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=F00DE3E7D3DAD715A907B61180236762B8E91789",
       "posted": "2026-11-24T06:54:38Z",
       "salary_min": 69900,
       "salary_max": 103900,
@@ -19406,7 +18775,7 @@
         "lng": -74.3106
       },
       "description": "Job Description Who we are Founded in 1987, Stefanini has been helping midsize, large and global enterprises increase the efficiency of their IT operations while also helping them leverage information technology to empower their businesses. Our offers include efficient, cost-reducing and effective…",
-      "url": "https://www.adzuna.com/land/ad/5976985603?se=oj44qgfs8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=2DACE400F640BCBD496D1DB2FBAD9994E5309C99",
+      "url": "https://www.adzuna.com/land/ad/5976985603?se=nF26A0_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=2DACE400F640BCBD496D1DB2FBAD9994E5309C99",
       "posted": "2026-11-24T03:58:45Z",
       "salary_min": 76366.58,
       "salary_max": 76366.58,
@@ -19479,7 +18848,7 @@
         "lng": null
       },
       "description": "Type of Requisition: Regular Clearance Level Must Currently Possess: Top Secret SCI Polygraph Clearance Level Must Be Able to Obtain: Top Secret SCI Polygraph Public Trust/Other Required: None Job Family: Cyber and IT Risk Management Job Qualifications: Skills: Information Security, Information…",
-      "url": "https://www.adzuna.com/land/ad/5976771569?se=cgiRowfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=A7B49D07F4BD3612B5DF7105DA7F49440383FB13",
+      "url": "https://www.adzuna.com/land/ad/5976771569?se=akMb_k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=A7B49D07F4BD3612B5DF7105DA7F49440383FB13",
       "posted": "2026-11-24T00:52:27Z",
       "salary_min": 97750,
       "salary_max": 132250,
@@ -20876,7 +20245,7 @@
         "lng": -106.6504
       },
       "description": "Position Summary Provide support and input in planning, implementing, upgrading, assessing and securing, protocols and guidelines, for the protection of the City’s computer networks, database systems, and information systems. Identify and coordinate support in identifying and managing risks of…",
-      "url": "https://www.adzuna.com/land/ad/5975847076?se=cgiRowfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=5FD595E30B46434971D8439E9E5B8A62B1EAC624",
+      "url": "https://www.adzuna.com/land/ad/5975847076?se=akMb_k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=5FD595E30B46434971D8439E9E5B8A62B1EAC624",
       "posted": "2026-11-23T01:19:28Z",
       "salary_min": 101213,
       "salary_max": 101213,
@@ -21164,7 +20533,7 @@
         "lng": -111.9191
       },
       "description": "Job Summary Business Intelligence Analysts Join our team as a Healthcare Business Intelligence Analyst, where you will play a pivotal role in leveraging advanced data analytics tools and platforms to unlock valuable insights within the realm of healthcare. This position focuses on utilizing Python,…",
-      "url": "https://www.adzuna.com/land/ad/5975116020?se=0AWOEwjs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=4ADADC2B3673E005668E99286BFD4448D3055356",
+      "url": "https://www.adzuna.com/land/ad/5975116020?se=hMTiY0_s8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=4ADADC2B3673E005668E99286BFD4448D3055356",
       "posted": "2026-11-22T08:47:34Z",
       "salary_min": 66198.52,
       "salary_max": 66198.52,
@@ -22676,7 +22045,7 @@
         "lng": -77.0469
       },
       "description": "Looking for an opportunity to make an impact? At Leidos, we deliver innovative solutions through the efforts of our diverse and talented people who are dedicated to our customers’ success. We empower our teams, contribute to our communities, and operate sustainable. Everything we do is built on a…",
-      "url": "https://www.adzuna.com/land/ad/5974985771?se=NJrmiwfs8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=4BF291826B7705E0D53CE4DF3A1FA9D7523C8B19",
+      "url": "https://www.adzuna.com/land/ad/5974985771?se=uC_D5E7s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=4BF291826B7705E0D53CE4DF3A1FA9D7523C8B19",
       "posted": "2026-11-22T07:00:44Z",
       "salary_min": 87100,
       "salary_max": 157450,
@@ -22868,7 +22237,7 @@
         "lng": -82.394
       },
       "description": "About Us Fueled by a fundamental belief in innovation, Resurgent Capital Services is an industry-leading financial services company in our sector. It all began 25 years ago when a small group of successful entrepreneurs had a vision for a new type of asset receivables company. One with a commitment…",
-      "url": "https://www.adzuna.com/land/ad/5974844878?se=2t4Brgfs8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=078A5C06B42215EAD2FEB546CDEABF6EE9778331",
+      "url": "https://www.adzuna.com/land/ad/5974844878?se=njdFBk_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=078A5C06B42215EAD2FEB546CDEABF6EE9778331",
       "posted": "2026-11-22T03:06:15Z",
       "salary_min": 42774.41,
       "salary_max": 42774.41,
@@ -22989,7 +22358,7 @@
         "lng": -77.3675
       },
       "description": "At Accenture Federal Services, nothing matters more than helping the US federal government make the nation stronger and safer and life better for people. Our 13,000 people are united in a shared purpose to pursue the limitless potential of technology and ingenuity for clients across defense,…",
-      "url": "https://www.adzuna.com/land/ad/5974769163?se=OL2R5gfs8RGyt9F-0IkFow&utm_medium=api&utm_source=4614dda1&v=A391EF901D34FA4DA923523B7207F5610548E900",
+      "url": "https://www.adzuna.com/land/ad/5974769163?se=aGSVPE_s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=A391EF901D34FA4DA923523B7207F5610548E900",
       "posted": "2026-11-22T01:21:10Z",
       "salary_min": 100200,
       "salary_max": 203400,
@@ -23266,30 +22635,6 @@
       "fingerprint": "6d310bf4e5519d8c"
     },
     {
-      "id": "adzuna_5974297881",
-      "title": "Software Engineer–Developer, Phantom Works Weapons (Associate or Experienced)",
-      "company": "Boeing",
-      "location": {
-        "display": "Kampville Court, Saint Charles County",
-        "city": "Kampville Court",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Job Description At Boeing, we innovate and collaborate to make the world a better place. We’re committed to fostering an environment for every teammate that’s welcoming, respectful and inclusive, with great opportunity for professional growth. Find your future with us. The Boeing Company is seeking…",
-      "url": "https://www.adzuna.com/details/5974297881?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-21T10:53:50Z",
-      "salary_min": 122308.77,
-      "salary_max": 122308.77,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "8607fb5307d8781a"
-    },
-    {
       "id": "adzuna_5974148809",
       "title": "Summer 2027 Network Cybersecurity Engineer Undergraduate Intern",
       "company": "Highmark Health",
@@ -23326,7 +22671,7 @@
         "lng": -95.3698
       },
       "description": "Position Description: Are you passionate about uncovering insights that drive smarter decisions and help organizations solve real world problems? Do you enjoy working with data, collaborating with teams, and using analytics and AI enabled tools to turn information into meaningful outcomes? If so,…",
-      "url": "https://www.adzuna.com/land/ad/5974147860?se=hmCFAQjs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=38CD05832D799DAC8DB3BF4FBEC57C9385F52415",
+      "url": "https://www.adzuna.com/land/ad/5974147860?se=etvPVU_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=38CD05832D799DAC8DB3BF4FBEC57C9385F52415",
       "posted": "2026-11-21T09:04:53Z",
       "salary_min": 58000,
       "salary_max": 95700,
@@ -26150,30 +25495,6 @@
       "fingerprint": "f9ec52fc1ff02793"
     },
     {
-      "id": "adzuna_5973086951",
-      "title": "Information System Security Analyst",
-      "company": "Cherokee Federal",
-      "location": {
-        "display": "San Antonio, Bexar County",
-        "city": "San Antonio",
-        "state": "TX",
-        "remote": false,
-        "lat": 29.4241,
-        "lng": -98.4936
-      },
-      "description": "JOB DESCRIPTION This position requires an active Secret clearance. A government contract requires that this position be restricted to U.S. citizens or legal permanent residents. You must provide documentation that you are a U.S. citizen or legal permanent resident to qualify. _Position Summary:_…",
-      "url": "https://www.adzuna.com/details/5973086951?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-20T11:44:25Z",
-      "salary_min": 60112.27,
-      "salary_max": 60112.27,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "6d5b0fb3503c72e8"
-    },
-    {
       "id": "adzuna_5973084159",
       "title": "Junior Desktop Support Technician",
       "company": "BAE Systems",
@@ -26268,30 +25589,6 @@
         "Software"
       ],
       "fingerprint": "3637da5dbcfd8cfd"
-    },
-    {
-      "id": "adzuna_5973066932",
-      "title": "Associate Software Engineer",
-      "company": "Boeing",
-      "location": {
-        "display": "Robertson, Saint Louis County",
-        "city": "Robertson",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Job Description At Boeing, we innovate and collaborate to make the world a better place. We’re committed to fostering an environment for every teammate that’s welcoming, respectful and inclusive, with great opportunity for professional growth. Find your future with us. Tapestry Solutions, A Boeing…",
-      "url": "https://www.adzuna.com/details/5973066932?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-20T10:53:37Z",
-      "salary_min": 126079.15,
-      "salary_max": 126079.15,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "31b41fe5b676581c"
     },
     {
       "id": "usajobs_27-IN-13120336-MJB",
@@ -26908,7 +26205,7 @@
         "lng": -91.6656
       },
       "description": "Date Posted: 2026-11-18&xa;&xa; Country: United States of America&xa;&xa; Location: US-IA-CEDAR RAPIDS-124 ~ 400 Collins Rd NE ~ BLDG 124&xa;&xa; Position Role Type: Onsite&xa;&xa; U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are…",
-      "url": "https://www.adzuna.com/land/ad/5972837620?se=tGLHSAjs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=1396533D8DAEC5F6715C9EB8972536AA3A1EF4A1",
+      "url": "https://www.adzuna.com/land/ad/5972837620?se=9Pg9lk_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=1396533D8DAEC5F6715C9EB8972536AA3A1EF4A1",
       "posted": "2026-11-20T07:03:03Z",
       "salary_min": 57200,
       "salary_max": 108800,
@@ -27125,7 +26422,7 @@
         "lng": -97.5164
       },
       "description": "Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: Other Job Family: Cyber and IT Risk Management Job Qualifications: Skills: Cybersecurity, Security Information and Event Management (SIEM), Security…",
-      "url": "https://www.adzuna.com/land/ad/5972623208?se=vA6hjgfs8RGs6pHCHepgOg&utm_medium=api&utm_source=4614dda1&v=A220629EE2835748C7DCBD7E6D6405087CCCBC4C",
+      "url": "https://www.adzuna.com/land/ad/5972623208?se=5EMR6E7s8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=A220629EE2835748C7DCBD7E6D6405087CCCBC4C",
       "posted": "2026-11-20T02:23:36Z",
       "salary_min": 57824,
       "salary_max": 71300,
@@ -27231,30 +26528,6 @@
         "Software"
       ],
       "fingerprint": "f710ca88ecfa6252"
-    },
-    {
-      "id": "adzuna_5972479057",
-      "title": "Drafter/Junior Engineer",
-      "company": "MHA ZENTGRAF CORPORATION",
-      "location": {
-        "display": "Buffalo, Erie County",
-        "city": "Buffalo",
-        "state": "NY",
-        "remote": false,
-        "lat": 42.8864,
-        "lng": -78.8784
-      },
-      "description": "Job Description Job Description \\n About Company: \\n If you're seeking a company that values inclusivity, development, supportive team dynamics, and stable global growth areas (e.g. hydrogen technology), MHA ZENTGRAF Corp. is a great place to work. We demonstrate values that align with positive…",
-      "url": "https://www.adzuna.com/land/ad/5972479057?se=KiP0Jgjs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=1AC7BE0658D7AE9885E7F1D44BA5755BAD6937FA",
-      "posted": "2026-11-20T00:17:55Z",
-      "salary_min": 82636.8,
-      "salary_max": 82636.8,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "340037cc1eec91d3"
     },
     {
       "id": "adzuna_5972473147",
@@ -27786,30 +27059,6 @@
       "fingerprint": "e9071d7fb75a2eba"
     },
     {
-      "id": "adzuna_5972174753",
-      "title": "Journeyman Computer User Support Specialist",
-      "company": "TEKsystems",
-      "location": {
-        "display": "Lenox Square Finance, Fulton County",
-        "city": "Lenox Square Finance",
-        "state": "GA",
-        "remote": false,
-        "lat": 32.7,
-        "lng": -83.4
-      },
-      "description": "Description Our Client is looking for a long - term Desktop Support technician to join their team. This person will be providing support to the Roybal campus of the Centers for Disease Control and Prevention. Seeking a full time position working as a desktop support team handles support calls…",
-      "url": "https://www.adzuna.com/details/5972174753?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-19T17:44:05Z",
-      "salary_min": 65131.75,
-      "salary_max": 65131.75,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "6c94677b235139a0"
-    },
-    {
       "id": "usajobs_TMCO - OGLW-27-13120000-EX",
       "title": "General Attorney (Cybersecurity and Information Technology Law) - Recruitment Incentive Authorized",
       "company": "Patent and Trademark Office",
@@ -28217,30 +27466,6 @@
         "AI/ML"
       ],
       "fingerprint": "a1c9e47f4de45e9a"
-    },
-    {
-      "id": "gh_stripe_8214618",
-      "title": "Full Stack Engineer, Enterprise Engineering",
-      "company": "Stripe",
-      "location": {
-        "display": "N/A",
-        "city": "N/A",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase…",
-      "url": "https://stripe.com/jobs/search?gh_jid=8214618",
-      "posted": "2026-11-19T12:12:27-05:00",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Greenhouse",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "fad65e588136fc9f"
     },
     {
       "id": "gh_stripe_8224915",
@@ -29253,6 +28478,30 @@
       "fingerprint": "579e238fdecd7163"
     },
     {
+      "id": "gh_stripe_8214616",
+      "title": "Full Stack Engineer, Enterprise Engineering",
+      "company": "Stripe",
+      "location": {
+        "display": "N/A",
+        "city": "N/A",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase…",
+      "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+      "posted": "2026-11-19T12:10:07-05:00",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Greenhouse",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "fad65e588136fc9f"
+    },
+    {
       "id": "gh_stripe_8336819",
       "title": "Blockchain Security Engineer, Bridge",
       "company": "Stripe",
@@ -29565,30 +28814,6 @@
       "fingerprint": "4c2a5285cda3ec84"
     },
     {
-      "id": "gh_stripe_8130867",
-      "title": "Software Engineer, Intern",
-      "company": "Stripe",
-      "location": {
-        "display": "London",
-        "city": "London",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start…",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
-      "posted": "2026-11-19T12:09:59-05:00",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Greenhouse",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "5d8b05fa31b9f518"
-    },
-    {
       "id": "gh_stripe_8130883",
       "title": "Software Engineer, Intern",
       "company": "Stripe",
@@ -29611,6 +28836,30 @@
         "Software"
       ],
       "fingerprint": "10c9a09dbf5882e2"
+    },
+    {
+      "id": "gh_stripe_8130867",
+      "title": "Software Engineer, Intern",
+      "company": "Stripe",
+      "location": {
+        "display": "London",
+        "city": "London",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start…",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+      "posted": "2026-11-19T12:09:59-05:00",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Greenhouse",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "5d8b05fa31b9f518"
     },
     {
       "id": "gh_stripe_8130807",
@@ -29661,19 +28910,19 @@
       "fingerprint": "105a0a9f72bba7c1"
     },
     {
-      "id": "gh_stripe_8130881",
+      "id": "gh_stripe_8130930",
       "title": "Software Engineer, New Grad",
       "company": "Stripe",
       "location": {
-        "display": "Dublin",
-        "city": "Dublin",
+        "display": "London",
+        "city": "London",
         "state": "",
         "remote": false,
         "lat": null,
         "lng": null
       },
       "description": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start…",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
       "posted": "2026-11-19T12:09:59-05:00",
       "salary_min": null,
       "salary_max": null,
@@ -29682,7 +28931,7 @@
       "categories": [
         "Software"
       ],
-      "fingerprint": "9b7144be03994777"
+      "fingerprint": "a869e9b75eb05590"
     },
     {
       "id": "gh_stripe_8130922",
@@ -29709,19 +28958,19 @@
       "fingerprint": "3a54d5a5b4a38df6"
     },
     {
-      "id": "gh_stripe_8130930",
+      "id": "gh_stripe_8130881",
       "title": "Software Engineer, New Grad",
       "company": "Stripe",
       "location": {
-        "display": "London",
-        "city": "London",
+        "display": "Dublin",
+        "city": "Dublin",
         "state": "",
         "remote": false,
         "lat": null,
         "lng": null
       },
       "description": "Who we are About Stripe Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start…",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
       "posted": "2026-11-19T12:09:59-05:00",
       "salary_min": null,
       "salary_max": null,
@@ -29730,7 +28979,7 @@
       "categories": [
         "Software"
       ],
-      "fingerprint": "a869e9b75eb05590"
+      "fingerprint": "9b7144be03994777"
     },
     {
       "id": "gh_stripe_8076626",
@@ -30297,7 +29546,7 @@
         "lng": null
       },
       "description": "Solutions Through Innovative Technologies, Inc. (STI-TEC) specializes in the delivery of professional business and information management services. STI-TEC offers government and commercial clients a comprehensive portfolio of services that identify, manage, distribute and improve business processes…",
-      "url": "https://www.adzuna.com/land/ad/5971725305?se=2h3GOwjs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=630386198AAC5FACB1EA0AA99B56BCEB5D4E6915",
+      "url": "https://www.adzuna.com/land/ad/5971725305?se=xGQMjE_s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=630386198AAC5FACB1EA0AA99B56BCEB5D4E6915",
       "posted": "2026-11-19T09:14:57Z",
       "salary_min": 88099.39,
       "salary_max": 88099.39,
@@ -30972,7 +30221,7 @@
         "lng": -87.5711
       },
       "description": "Overview: Cyber threats evolve every day, and protecting our customers’ information is one of the most important things we do. We are seeking an Information Security Analyst who is curious, analytical, and motivated to stay ahead of emerging cybersecurity threats. In this role, you will help…",
-      "url": "https://www.adzuna.com/land/ad/5971578867?se=cgiRowfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=8893B2BCE8CB5CBD7BB9B0A976D6FD532C1F3833",
+      "url": "https://www.adzuna.com/land/ad/5971578867?se=akMb_k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=8893B2BCE8CB5CBD7BB9B0A976D6FD532C1F3833",
       "posted": "2026-11-19T07:34:56Z",
       "salary_min": 62704.91,
       "salary_max": 62704.91,
@@ -31069,7 +30318,7 @@
         "lng": -82.8
       },
       "description": "Overview: Cyber threats evolve every day, and protecting our customers’ information is one of the most important things we do. We are seeking an Information Security Analyst who is curious, analytical, and motivated to stay ahead of emerging cybersecurity threats. In this role, you will help…",
-      "url": "https://www.adzuna.com/land/ad/5971569862?se=cgiRowfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=3F342164138342FE6C8E9F9B56274185E2F374D8",
+      "url": "https://www.adzuna.com/land/ad/5971569862?se=akMb_k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=3F342164138342FE6C8E9F9B56274185E2F374D8",
       "posted": "2026-11-19T06:56:50Z",
       "salary_min": 60558.66,
       "salary_max": 60558.66,
@@ -31237,7 +30486,7 @@
         "lng": -94.3
       },
       "description": "Why Work at Banner? For over 50 years, Banner Engineering has been at the forefront of industrial automation. We offer products and solutions including award-winning sensors, wireless solutions, machine safety, indication and LED lighting. From Fortune 500 leaders to innovative startups, Banner's…",
-      "url": "https://www.adzuna.com/land/ad/5971205927?se=cgiRowfs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=1D7082DF82557C6900603A1FB905DEC2598C6533",
+      "url": "https://www.adzuna.com/land/ad/5971205927?se=akMb_k7s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=1D7082DF82557C6900603A1FB905DEC2598C6533",
       "posted": "2026-11-19T01:44:34Z",
       "salary_min": 82245,
       "salary_max": 116033,
@@ -31624,7 +30873,7 @@
         "lng": null
       },
       "description": "This is an ONSITE ENTRY LEVEL position. The pay range for this job is $22-$25/hour . This position is not eligible for relocation benefits and is expected to be performed on site. Candidates must be authorized to work in the US. We are not able to offer sponsorship of work visas for this position.…",
-      "url": "https://www.adzuna.com/land/ad/5971097425?se=hmCFAQjs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=527DB2D42559EAB2B2943D93BE669B27F8FDF8FB",
+      "url": "https://www.adzuna.com/land/ad/5971097425?se=etvPVU_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=527DB2D42559EAB2B2943D93BE669B27F8FDF8FB",
       "posted": "2026-11-18T23:58:50Z",
       "salary_min": 45760,
       "salary_max": 52000,
@@ -31682,30 +30931,6 @@
         "Cyber"
       ],
       "fingerprint": "b9526e8759d7f7d7"
-    },
-    {
-      "id": "adzuna_5970972289",
-      "title": "Service Desk Analyst",
-      "company": "TEKsystems",
-      "location": {
-        "display": "Westerville, Franklin County",
-        "city": "Westerville",
-        "state": "OH",
-        "remote": false,
-        "lat": 40.1146,
-        "lng": -82.9105
-      },
-      "description": "Service Desk Analyst Job Description We are seeking a Service Desk Analyst with an active CompTIA A certification and strong customer service skills. The ideal candidate will have experience providing technical support to end users, troubleshooting hardware and software issues, managing service…",
-      "url": "https://www.adzuna.com/details/5970972289?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-18T21:42:42Z",
-      "salary_min": 67240.29,
-      "salary_max": 67240.29,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "160b833daa355aa7"
     },
     {
       "id": "gh_scaleai_4751059005",
@@ -32097,30 +31322,6 @@
       "fingerprint": "c79db827eaf936d4"
     },
     {
-      "id": "gh_scaleai_4730836005",
-      "title": "Software Engineer - New Grad",
-      "company": "Scaleai",
-      "location": {
-        "display": "San Francisco, CA",
-        "city": "San Francisco",
-        "state": "CA",
-        "remote": false,
-        "lat": 37.7749,
-        "lng": -122.4194
-      },
-      "description": "At Scale, our mission is to develop reliable AI systems for the world's most important decisions. For 10 years, Scale has provided the high-quality data and full-stack technologies that power the world's leading models, and has helped enterprises and governments build, deploy, and oversee AI…",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
-      "posted": "2026-11-18T19:40:55-05:00",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Greenhouse",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "d3bf06c4b7256de4"
-    },
-    {
       "id": "gh_scaleai_4730851005",
       "title": "Software Engineer - New Grad",
       "company": "Scaleai",
@@ -32143,6 +31344,30 @@
         "Software"
       ],
       "fingerprint": "00c8e2634290a78b"
+    },
+    {
+      "id": "gh_scaleai_4730836005",
+      "title": "Software Engineer - New Grad",
+      "company": "Scaleai",
+      "location": {
+        "display": "San Francisco, CA",
+        "city": "San Francisco",
+        "state": "CA",
+        "remote": false,
+        "lat": 37.7749,
+        "lng": -122.4194
+      },
+      "description": "At Scale, our mission is to develop reliable AI systems for the world's most important decisions. For 10 years, Scale has provided the high-quality data and full-stack technologies that power the world's leading models, and has helped enterprises and governments build, deploy, and oversee AI…",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+      "posted": "2026-11-18T19:40:55-05:00",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Greenhouse",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "d3bf06c4b7256de4"
     },
     {
       "id": "gh_scaleai_4736426005",
@@ -32551,6 +31776,79 @@
         "Cyber"
       ],
       "fingerprint": "922dee30b2c381e3"
+    },
+    {
+      "id": "adzuna_5970496642",
+      "title": "SOC Analyst - Tier 1",
+      "company": "The Squires Group",
+      "location": {
+        "display": "Crystal, Arlington County",
+        "city": "Crystal",
+        "state": "VA",
+        "remote": false,
+        "lat": 36.8513,
+        "lng": -78.9179
+      },
+      "description": "Our client has multiple openings for SOC Tier 1 Analysts to join a fast-paced, fully remote Security Operations Center supporting a federal environment project. These are hands-on opportunities for cybersecurity professionals who enjoy investigating security alerts, identifying potential threats,…",
+      "url": "https://www.adzuna.com/details/5970496642?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-18T11:01:21Z",
+      "salary_min": 89979.34,
+      "salary_max": 89979.34,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "b7f662d446a81012"
+    },
+    {
+      "id": "adzuna_5970496644",
+      "title": "Compliance Analyst - Junior",
+      "company": "The Squires Group",
+      "location": {
+        "display": "Crystal, Arlington County",
+        "city": "Crystal",
+        "state": "VA",
+        "remote": false,
+        "lat": 36.8513,
+        "lng": -78.9179
+      },
+      "description": "We’re hiring one Junior Compliance Analyst who is ready to build their cybersecurity career in a fully remote federal environment. This is a great opportunity to gain hands-on experience with NIST RMF, FISMA, FedRAMP, security controls, vulnerability management, and audit support . You’ll work…",
+      "url": "https://www.adzuna.com/details/5970496644?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-18T11:01:21Z",
+      "salary_min": 93014.24,
+      "salary_max": 93014.24,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "5ba7c58b2535234f"
+    },
+    {
+      "id": "adzuna_5970488847",
+      "title": "Security Operations Engineer",
+      "company": "Brevan Howard Asset Management",
+      "location": {
+        "display": "US",
+        "city": "US",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "The Team The Information Security Team is responsible for protecting the company’s infrastructure, intellectual property and digital assets. The team has a broad scope of responsibilities and tackles projects in different security verticals (IAM, GRC, Cloud Security, Application Security, Detection…",
+      "url": "https://www.adzuna.com/details/5970488847?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-18T10:53:23Z",
+      "salary_min": 129265.38,
+      "salary_max": 129265.38,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber",
+        "Cloud"
+      ],
+      "fingerprint": "90a88d32f7947ae6"
     },
     {
       "id": "gh_cloudflare_8398448",
@@ -33720,7 +33018,7 @@
         "lng": -79.2686
       },
       "description": "Radiance Technologies is an employee-owned company with benefits that are unmatched by most companies in the Huntsville area. Employee ownership, generous 401K and profit sharing, health/dental/life/vision insurance benefits, interesting assignments, educational reimbursement, competitive salaries,…",
-      "url": "https://www.adzuna.com/land/ad/5970235434?se=4vwfsAfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=374FE85470C579BBC012340242C960FF59B3F490",
+      "url": "https://www.adzuna.com/land/ad/5970235434?se=_DZACE_s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=374FE85470C579BBC012340242C960FF59B3F490",
       "posted": "2026-11-18T06:50:24Z",
       "salary_min": 58486.55,
       "salary_max": 58486.55,
@@ -33912,7 +33210,7 @@
         "lng": null
       },
       "description": "State of NJ Job Title: Help Desk Analyst Shift: Monday-Friday 2pm-10pm Note: 35-hour workweek FULLY REMOTE Help Desk Coordinator will assist customers with computer and application issues to determine the root cause of a problem and perform the necessary functions to resolve the problem. Excellent…",
-      "url": "https://www.adzuna.com/land/ad/5969998313?se=4vwfsAfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=9F2D05BAAE8DA69F490CFDA6A9038ED30BF38E8B",
+      "url": "https://www.adzuna.com/land/ad/5969998313?se=_DZACE_s8RGPKfIUkWfQjg&utm_medium=api&utm_source=4614dda1&v=9F2D05BAAE8DA69F490CFDA6A9038ED30BF38E8B",
       "posted": "2026-11-18T02:29:50Z",
       "salary_min": 42758.14,
       "salary_max": 42758.14,
@@ -34343,30 +33641,6 @@
         "Infrastructure"
       ],
       "fingerprint": "0a7bf93de0875e07"
-    },
-    {
-      "id": "adzuna_5969658959",
-      "title": "Service Desk Technician",
-      "company": "TEKsystems",
-      "location": {
-        "display": "Cherry Hill, Camden County",
-        "city": "Cherry Hill",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "TEKsystems is in search of an entry level IT support candidate to join our System Support Specialist team. This role will be responsible for systems monitoring, troubleshooting hardware & software, providing positive customer experience by solving issues reported through email and phone. This…",
-      "url": "https://www.adzuna.com/details/5969658959?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-17T21:38:46Z",
-      "salary_min": 72917.6,
-      "salary_max": 72917.6,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "3d19a060703a1b46"
     },
     {
       "id": "gh_cloudflare_8229998",
@@ -35118,30 +34392,6 @@
       "fingerprint": "1c245da816c2bb6d"
     },
     {
-      "id": "adzuna_5968454628",
-      "title": "Desktop Support Technician - On-site $25/hr",
-      "company": "TEKsystems",
-      "location": {
-        "display": "Tuckahoe, Henrico County",
-        "city": "Tuckahoe",
-        "state": "VA",
-        "remote": false,
-        "lat": 37.8,
-        "lng": -78.2
-      },
-      "description": "Desktop Support Technician (Contract-to-Hire) Location: Onsite, 5 Days per Week Duration: 6-Month Contract to Start Pay Rate: $25/hour Contract-to-Hire: Yes Conversion Rate once permanent: $26-$28/hour based on experience Overview We are seeking a Desktop Support Technician to join a fast-paced IT…",
-      "url": "https://www.adzuna.com/details/5968454628?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-16T21:15:14Z",
-      "salary_min": 52000,
-      "salary_max": 52000,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "IT"
-      ],
-      "fingerprint": "ab9fbdcf3383c703"
-    },
-    {
       "id": "adzuna_5968444809",
       "title": "Help Desk Analyst",
       "company": "Apidel Technologies",
@@ -35298,7 +34548,7 @@
         "lng": -76.8788
       },
       "description": "Security Operations Center Analyst The Opportunity: Are you ready to take a strategic role in cyber defense for U.S Cyber Command? Do you want to use your experience-based knowledge to protect critical warfighter infrastructure from the constant onslaught of cyber threats? If you want a position…",
-      "url": "https://www.adzuna.com/land/ad/5967800107?se=6mJekAfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=4DE93F18DA1D83DE2BC9E9A92B8329457744100D",
+      "url": "https://www.adzuna.com/land/ad/5967800107?se=5EMR6E7s8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=4DE93F18DA1D83DE2BC9E9A92B8329457744100D",
       "posted": "2026-11-16T08:39:22Z",
       "salary_min": 69400,
       "salary_max": 158000,
@@ -35356,6 +34606,30 @@
         "Cyber"
       ],
       "fingerprint": "4d19c2e8d4de171c"
+    },
+    {
+      "id": "adzuna_5967723223",
+      "title": "Software Engineer",
+      "company": "Highmark Health",
+      "location": {
+        "display": "US",
+        "city": "US",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Company : enGen Job Description : JOB SUMMARY This job is an integral member of an agile software engineer team responsible for building complex scalable software applications across all digital channels to serve our customers. The position will be responsible for taking an enterprise-wide,…",
+      "url": "https://www.adzuna.com/details/5967723223?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-16T07:55:04Z",
+      "salary_min": 86400,
+      "salary_max": 86400,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "8cf735a83cf3f724"
     },
     {
       "id": "adzuna_5967721983",
@@ -35430,30 +34704,6 @@
       "fingerprint": "6f97217fb51be512"
     },
     {
-      "id": "adzuna_5967665895",
-      "title": "Enterprise Information Security & Technology Risk Analyst",
-      "company": "First Hawaiian Bank",
-      "location": {
-        "display": "Honolulu, Hawaii",
-        "city": "Honolulu",
-        "state": "HI",
-        "remote": false,
-        "lat": 21.3099,
-        "lng": -157.8581
-      },
-      "description": "Job-ID: 570 Category: Enterprise-wide Services Location: Honolulu, HI, United States Workplace: On-site Schedule: Full time Posted: 2026-10-20 First Hawaiian Bank is currently seeking an Enterprise Information Security & Technology Risk Analyst to join the team in the Enterprise Information…",
-      "url": "https://www.adzuna.com/details/5967665895?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-16T06:11:39Z",
-      "salary_min": 128113.71,
-      "salary_max": 128113.71,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "f88e85d0fd72f091"
-    },
-    {
       "id": "adzuna_5967664338",
       "title": "Cyber ServiceNow SecOps/ SIR – Business Process Consultant",
       "company": "Deloitte",
@@ -35500,30 +34750,6 @@
         "Cyber"
       ],
       "fingerprint": "29ecaf0e6d250475"
-    },
-    {
-      "id": "adzuna_5967664323",
-      "title": "Cyber ServiceNow SecOps/ SIR – Business Process Consultant",
-      "company": "Deloitte",
-      "location": {
-        "display": "San Antonio, Bexar County",
-        "city": "San Antonio",
-        "state": "TX",
-        "remote": false,
-        "lat": 29.4241,
-        "lng": -98.4936
-      },
-      "description": "Position Summary Our Deloitte Cyber team understands the unique challenges and opportunities businesses face in cybersecurity. Join our team to deliver powerful solutions to help our clients navigate the ever-changing threat landscape. Through powerful solutions and managed services that simplify…",
-      "url": "https://www.adzuna.com/details/5967664323?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-16T06:11:03Z",
-      "salary_min": 75081.16,
-      "salary_max": 75081.16,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "305474e96e28863b"
     },
     {
       "id": "adzuna_5967664334",
@@ -35596,30 +34822,6 @@
         "Cyber"
       ],
       "fingerprint": "1483dd8f6b6fb468"
-    },
-    {
-      "id": "adzuna_5967664004",
-      "title": "Cyber ServiceNow SecOps/ SIR – Business Process Consultant",
-      "company": "Deloitte",
-      "location": {
-        "display": "Charlotte, Mecklenburg County",
-        "city": "Charlotte",
-        "state": "NC",
-        "remote": false,
-        "lat": 35.2271,
-        "lng": -80.8431
-      },
-      "description": "Position Summary Our Deloitte Cyber team understands the unique challenges and opportunities businesses face in cybersecurity. Join our team to deliver powerful solutions to help our clients navigate the ever-changing threat landscape. Through powerful solutions and managed services that simplify…",
-      "url": "https://www.adzuna.com/details/5967664004?utm_medium=api&utm_source=4614dda1",
-      "posted": "2026-11-16T06:10:59Z",
-      "salary_min": 75579.88,
-      "salary_max": 75579.88,
-      "source": "Adzuna",
-      "federal": false,
-      "categories": [
-        "Cyber"
-      ],
-      "fingerprint": "01dbda92f7c217db"
     },
     {
       "id": "adzuna_5967636507",
@@ -35815,6 +35017,30 @@
       "fingerprint": "2d7471f6c9370e5d"
     },
     {
+      "id": "adzuna_5966927448",
+      "title": "Full Stack Developer/Programmer (Re-posted)",
+      "company": "Laredo College",
+      "location": {
+        "display": "Laredo, Webb County",
+        "city": "Laredo",
+        "state": "TX",
+        "remote": false,
+        "lat": 27.5155,
+        "lng": -99.4986
+      },
+      "description": "Duties and Responsibilities Essential Duties and Responsibilities The Full Stack Developer/Programmer is responsible for understanding all stages of the software programming life cycle from inception to implementation. Responsibilities include, but are not limited to, requirements gathering, system…",
+      "url": "https://www.adzuna.com/details/5966927448?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-15T09:17:31Z",
+      "salary_min": 52286,
+      "salary_max": 62980,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "da0758c0244a3552"
+    },
+    {
       "id": "adzuna_5966893533",
       "title": "Desktop Support Technician",
       "company": "TEKsystems",
@@ -35934,6 +35160,30 @@
         "IT"
       ],
       "fingerprint": "528f5c272d7669ce"
+    },
+    {
+      "id": "adzuna_5966848083",
+      "title": "Software Engineer",
+      "company": "Highmark Health",
+      "location": {
+        "display": "Penbrook, Dauphin County",
+        "city": "Penbrook",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Company : enGen Job Description : JOB SUMMARY This job is an integral member of an agile software engineer team responsible for building complex scalable software applications across all digital channels to serve our customers. The position will be responsible for taking an enterprise-wide,…",
+      "url": "https://www.adzuna.com/details/5966848083?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-15T08:10:29Z",
+      "salary_min": 111791.59,
+      "salary_max": 111791.59,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "7c3eedc4056c534a"
     },
     {
       "id": "adzuna_5966846284",
@@ -36380,7 +35630,7 @@
         "lng": null
       },
       "description": "The Digital Sector at Leidos has a career opportunity for a Desktop Support Technician in support of the Air Force National Capital Region (AFNCR) IT Services program at The Pentagon. Unleash Your Potentia l The Leidos Digital Sector provides a diverse portfolio of systems, solutions, and services…",
-      "url": "https://www.adzuna.com/land/ad/5965974840?se=Aj8Sygfs8RGyt9F-0IkFow&utm_medium=api&utm_source=4614dda1&v=5DAF3521DEDFEAE3AF80293288DC6758CEA7D2C1",
+      "url": "https://www.adzuna.com/land/ad/5965974840?se=RA57IU_s8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=5DAF3521DEDFEAE3AF80293288DC6758CEA7D2C1",
       "posted": "2026-11-14T08:46:01Z",
       "salary_min": 52000,
       "salary_max": 94000,
@@ -36390,6 +35640,30 @@
         "IT"
       ],
       "fingerprint": "8ee0d0ca1882d388"
+    },
+    {
+      "id": "adzuna_5965957200",
+      "title": "Software Engineer (IBM Cognos)",
+      "company": "Highmark Health",
+      "location": {
+        "display": "Ny State Campus, Albany County",
+        "city": "Ny State Campus",
+        "state": "NY",
+        "remote": false,
+        "lat": 42.9,
+        "lng": -75.5
+      },
+      "description": "Company : enGen Job Description : JOB SUMMARY CANDIDATE MUST BE US Citizen (due to contractual/access requirements) This job is an integral member of an agile software engineer team responsible for building complex scalable software applications across all digital channels to serve our customers.…",
+      "url": "https://www.adzuna.com/details/5965957200?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-14T08:30:00Z",
+      "salary_min": 127308.16,
+      "salary_max": 127308.16,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "252f0ee41e39c5b9"
     },
     {
       "id": "adzuna_5965951247",
@@ -36644,7 +35918,7 @@
         "lng": -105.2705
       },
       "description": "info_outline X In most instances, this position requires in-person interviews as part of the hiring process. The application window will be open until at least November 26, 2026. This opportunity will remain online based on business needs which may be before or after the specified date. Minimum…",
-      "url": "https://www.adzuna.com/land/ad/5965630645?se=LlnXCQjs8RG75cyZs4nzyg&utm_medium=api&utm_source=4614dda1&v=5AA218EBFF762B035FA5FEB1BE30946F83CEE7F8",
+      "url": "https://www.adzuna.com/land/ad/5965630645?se=tsh7XU_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=5AA218EBFF762B035FA5FEB1BE30946F83CEE7F8",
       "posted": "2026-11-14T05:45:22Z",
       "salary_min": 130000,
       "salary_max": 187000,
@@ -36716,7 +35990,7 @@
         "lng": -77.2
       },
       "description": "Leidos is seeking a Junior Software Engineer , who will be a member of a dynamic team in Gaithersburg, MD, working on the development/maintenance of software that improves aircraft runway and terminal congestion. Nationwide congestion is increasing, and the need for efficient aircraft traffic…",
-      "url": "https://www.adzuna.com/land/ad/5965557435?se=mCBZKQjs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=539A0D5B5999A6473614DA05267D0B3E0E51D432",
+      "url": "https://www.adzuna.com/land/ad/5965557435?se=8EDHeE_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=539A0D5B5999A6473614DA05267D0B3E0E51D432",
       "posted": "2026-11-14T04:08:35Z",
       "salary_min": 69550,
       "salary_max": 125725,
@@ -37570,6 +36844,30 @@
       "fingerprint": "6466e53d79ff8181"
     },
     {
+      "id": "adzuna_5964308592",
+      "title": "Desktop Support Technician",
+      "company": "Mercyhealth",
+      "location": {
+        "display": "Janesville, Rock County",
+        "city": "Janesville",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "OVERVIEW Provides technical support by installing, repairing, upgrading, and maintaining PC equipment, software, and systems to meet user needs. Troubleshoots software compatibility issues, supports third-party applications and project implementations, and escalates complex issues as needed.…",
+      "url": "https://www.adzuna.com/details/5964308592?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-13T04:38:10Z",
+      "salary_min": 51168,
+      "salary_max": 79331,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "d02e774e23b1774e"
+    },
+    {
       "id": "adzuna_5964290443",
       "title": "Information Security Analyst",
       "company": "Methodist Healthcare Ministries of S. Tx",
@@ -37640,6 +36938,54 @@
         "IT"
       ],
       "fingerprint": "4cf10450065d7301"
+    },
+    {
+      "id": "adzuna_5964152384",
+      "title": "Desktop Support Technician, Tier I",
+      "company": "The Centers",
+      "location": {
+        "display": "Cleveland, Cuyahoga County",
+        "city": "Cleveland",
+        "state": "OH",
+        "remote": false,
+        "lat": 41.4993,
+        "lng": -81.6944
+      },
+      "description": "Job Summary The Desktop Support Technician – Tier I provides frontline technical support to staff utilizing desktops, laptops, mobile devices, applications, telecommunications equipment, peripherals, and related technology. This position serves as the initial point of contact for technical support…",
+      "url": "https://www.adzuna.com/details/5964152384?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-13T01:11:11Z",
+      "salary_min": 33305.06,
+      "salary_max": 33305.06,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "97e3f1da9efb3776"
+    },
+    {
+      "id": "adzuna_5964064821",
+      "title": "Desktop Support Specialist",
+      "company": "The Planet Group",
+      "location": {
+        "display": "US",
+        "city": "US",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "WE'RE HIRING: Desktop Support Technician! Location: Louisville, KY (Hybrid) Salary: $50K–$65K Looking for a hands-on IT professional to join our team and provide technical support in a fast-paced production environment. Key Requirements: 2 years of IT/Desktop Support experience Strong Microsoft 365…",
+      "url": "https://www.adzuna.com/details/5964064821?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-13T00:40:14Z",
+      "salary_min": 35831.3,
+      "salary_max": 35831.3,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "d7aaa321b0076029"
     },
     {
       "id": "usajobs_27-PS-13111169-DH",
@@ -37791,6 +37137,30 @@
       "fingerprint": "d9b20f7e7f332a02"
     },
     {
+      "id": "adzuna_5963728272",
+      "title": "Software Engineer (Junior / Mid-Level)",
+      "company": "Pura",
+      "location": {
+        "display": "Pleasant Grove, Utah County",
+        "city": "Pleasant Grove",
+        "state": "UT",
+        "remote": false,
+        "lat": 40.372,
+        "lng": -111.7333
+      },
+      "description": "Software Engineer (Junior / Mid-Level) Device Platform · Reports to: Director of Software Engineering · Full Time · Office / Remote / Hybrid Join Us at Pura—Reimagining Fragrance for the Future At Pura, we believe life is better when it smells good. Fragrance has the unique power to transform…",
+      "url": "https://www.adzuna.com/details/5963728272?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-12T17:27:51Z",
+      "salary_min": 104836.25,
+      "salary_max": 104836.25,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "51734d44d3918d52"
+    },
+    {
       "id": "gh_anthropic_5437172008",
       "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
       "company": "Anthropic",
@@ -37887,6 +37257,54 @@
       "fingerprint": "98b2d1a0c5cd893f"
     },
     {
+      "id": "adzuna_5963291264",
+      "title": "Junior Desktop Support Technician - Secret Clearance",
+      "company": "Dunhill Solutions",
+      "location": {
+        "display": "Kansas City, Jackson County",
+        "city": "Kansas City",
+        "state": "KS",
+        "remote": false,
+        "lat": 39.1142,
+        "lng": -94.6275
+      },
+      "description": "Field Office Technician, Junior - Secret Clearance On-site in Kansas City, MO The Field Office Technician, Junior provides frontline, on-site technical support for personal computer hardware, software, peripherals and related end-user technology in a federal IT environment. The role responds to…",
+      "url": "https://www.adzuna.com/details/5963291264?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-12T09:43:26Z",
+      "salary_min": 44096,
+      "salary_max": 57304,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "IT"
+      ],
+      "fingerprint": "8db7592710bfff57"
+    },
+    {
+      "id": "adzuna_5963234519",
+      "title": "Junior Mobile Device RE and Software Engineer – HYBRID!",
+      "company": "AnaVation",
+      "location": {
+        "display": "Lorton, Fairfax County",
+        "city": "Lorton",
+        "state": "VA",
+        "remote": false,
+        "lat": 38.6929,
+        "lng": -77.204
+      },
+      "description": "Be Challenged and Make a Difference In a world of technology, people make the difference. We believe if we invest in great people, then great things will happen. At AnaVation, we provide unmatched value to our customers and employees through innovative solutions and an engaging culture. Description…",
+      "url": "https://www.adzuna.com/details/5963234519?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-12T09:15:46Z",
+      "salary_min": 62750,
+      "salary_max": 145156,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "1e7f1a9468800ee7"
+    },
+    {
       "id": "usajobs_IN-13113131-AR-27-020",
       "title": "IT SPECIALIST (NETWORK/SYSADMIN)",
       "company": "Army National Guard Units",
@@ -37933,6 +37351,30 @@
         "Cyber"
       ],
       "fingerprint": "11e1dd505f25fab0"
+    },
+    {
+      "id": "adzuna_5963194472",
+      "title": "Full Stack Software Engineer",
+      "company": "UnitedHealth Group",
+      "location": {
+        "display": "Eden Prairie, Hennepin County",
+        "city": "Eden Prairie",
+        "state": "MN",
+        "remote": false,
+        "lat": 44.8574,
+        "lng": -93.4376
+      },
+      "description": "Requisition number: 2397159 Job category: Technology Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits,…",
+      "url": "https://www.adzuna.com/details/5963194472?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-12T08:38:53Z",
+      "salary_min": 104433.71,
+      "salary_max": 104433.71,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "3d2010fe32e17de4"
     },
     {
       "id": "adzuna_5963174788",
@@ -38101,6 +37543,30 @@
         "Cyber"
       ],
       "fingerprint": "6a9ce562d681aec8"
+    },
+    {
+      "id": "adzuna_5963062835",
+      "title": "Jr-Mid Software Engineer - Sentinel",
+      "company": "Auria",
+      "location": {
+        "display": "Ogden, Weber County",
+        "city": "Ogden",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "Auria is seeking a Junior - Mid Software Engineer (1 - 9 years of experience) to support the Sentinel program (formerly called the Ground Based Strategic Deterrent - GBSD). This position is in the Ogden, UT area . The candidate has a unique opportunity to join a true development team and contribute…",
+      "url": "https://www.adzuna.com/details/5963062835?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-12T07:37:48Z",
+      "salary_min": 80000,
+      "salary_max": 140000,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "a2dc1f59390109f4"
     },
     {
       "id": "adzuna_5963058261",
@@ -39123,7 +38589,7 @@
         "lng": null
       },
       "description": "Type of Requisition: Regular Clearance Level Must Currently Possess: Secret Clearance Level Must Be Able to Obtain: Secret Public Trust/Other Required: None Job Family: Cyber and IT Risk Management Job Qualifications: Skills: Continuous Monitoring, Incident Management, Information Security,…",
-      "url": "https://www.adzuna.com/land/ad/5961381899?se=vHbepwfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=FA7E5FE113E565135AD3E88EF36B5B8B45F79114",
+      "url": "https://www.adzuna.com/land/ad/5961381899?se=EGsZAE_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=FA7E5FE113E565135AD3E88EF36B5B8B45F79114",
       "posted": "2026-11-11T03:31:07Z",
       "salary_min": 72250,
       "salary_max": 97750,
@@ -40616,7 +40082,7 @@
         "lng": -75.5
       },
       "description": "Live Your Passion. Add Your Magic. At Montage International, we are doing something different, something exciting and it takes passionate people to bring our vision to life. We have built a culture that leads with the important notion we live by every day; do what you love. If this resonates with…",
-      "url": "https://www.adzuna.com/land/ad/5958264904?se=QF69sgfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=8ECD4B37663AB9F8433C9CF267775649B08275C7",
+      "url": "https://www.adzuna.com/land/ad/5958264904?se=kBXzCk_s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=8ECD4B37663AB9F8433C9CF267775649B08275C7",
       "posted": "2026-11-08T10:01:13Z",
       "salary_min": 62400,
       "salary_max": 62400,
@@ -40760,7 +40226,7 @@
         "lng": -87.6298
       },
       "description": "Department Booth IT: Service Desk About the Department The University of Chicago Booth School of Business is the second-oldest business school in the U.S. and second to none when it comes to influencing business education and business practices. Since 1898, the school has produced ideas and leaders…",
-      "url": "https://www.adzuna.com/land/ad/5958060557?se=QF69sgfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=71C8D4CF3FBE4D9B397226A07C886E7F70543908",
+      "url": "https://www.adzuna.com/land/ad/5958060557?se=kBXzCk_s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=71C8D4CF3FBE4D9B397226A07C886E7F70543908",
       "posted": "2026-11-08T07:38:15Z",
       "salary_min": 62400,
       "salary_max": 70720,
@@ -40880,7 +40346,7 @@
         "lng": -98.4936
       },
       "description": "Job Title: Junior Linux Systems Administrator Job Category: Information Technology Time Type: Full time Minimum Clearance Required to Start: None Employee Type: Regular Percentage of Travel Required: Up to 10% Type of Travel: Local * * * The Opportunity: What You’ll Get to Do: Works in a software…",
-      "url": "https://www.adzuna.com/land/ad/5957750762?se=YqGOwgfs8RG75cyZs4nzyg&utm_medium=api&utm_source=4614dda1&v=37A80A0EF96524D91C342D1BE2825490D3B15114",
+      "url": "https://www.adzuna.com/land/ad/5957750762?se=KFmPGk_s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=37A80A0EF96524D91C342D1BE2825490D3B15114",
       "posted": "2026-11-08T00:53:43Z",
       "salary_min": 60100,
       "salary_max": 123200,
@@ -42385,30 +41851,6 @@
       "fingerprint": "7c3eb79494daf7c2"
     },
     {
-      "id": "gh_datadog_8114161",
-      "title": "Software Engineering Intern",
-      "company": "Datadog",
-      "location": {
-        "display": "Madrid, Spain",
-        "city": "Madrid",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "We’re looking for Software Engineering Interns to help build and scale the systems that power Datadog’s observability and security platform. Interns contribute directly to real-world engineering challenges across backend, frontend, infrastructure, data engineering, and developer tooling while…",
-      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-      "posted": "2026-11-05T12:12:56-05:00",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Greenhouse",
-      "federal": false,
-      "categories": [
-        "Infrastructure"
-      ],
-      "fingerprint": "ecdd4d64ca81af02"
-    },
-    {
       "id": "gh_datadog_8114186",
       "title": "Software Engineering Intern",
       "company": "Datadog",
@@ -42431,6 +41873,30 @@
         "Infrastructure"
       ],
       "fingerprint": "7188825798ee4455"
+    },
+    {
+      "id": "gh_datadog_8114161",
+      "title": "Software Engineering Intern",
+      "company": "Datadog",
+      "location": {
+        "display": "Madrid, Spain",
+        "city": "Madrid",
+        "state": "",
+        "remote": false,
+        "lat": null,
+        "lng": null
+      },
+      "description": "We’re looking for Software Engineering Interns to help build and scale the systems that power Datadog’s observability and security platform. Interns contribute directly to real-world engineering challenges across backend, frontend, infrastructure, data engineering, and developer tooling while…",
+      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "posted": "2026-11-05T12:12:56-05:00",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Greenhouse",
+      "federal": false,
+      "categories": [
+        "Infrastructure"
+      ],
+      "fingerprint": "ecdd4d64ca81af02"
     },
     {
       "id": "usajobs_NE-13110665-AF-27-005",
@@ -42661,7 +42127,7 @@
         "lng": null
       },
       "description": "Date Posted: 2026-11-03&xa;&xa; Country: United States of America&xa;&xa; Location: US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17&xa;&xa; Position Role Type: Onsite&xa;&xa; U.S. Citizen, U.S. Person, or Immigration Status Requirements: The ability to obtain and maintain a U.S. government…",
-      "url": "https://www.adzuna.com/land/ad/5954037743?se=svp11wfs8RGs6pHCHepgOg&utm_medium=api&utm_source=4614dda1&v=0324D5E9D32F661712EC236A0A76A0459273FF81",
+      "url": "https://www.adzuna.com/land/ad/5954037743?se=aiWgLU_s8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=0324D5E9D32F661712EC236A0A76A0459273FF81",
       "posted": "2026-11-05T03:39:51Z",
       "salary_min": 95500,
       "salary_max": 181700,
@@ -42781,7 +42247,7 @@
         "lng": -79.8
       },
       "description": "Type of Requisition: Regular Clearance Level Must Currently Possess: Secret Clearance Level Must Be Able to Obtain: Secret Public Trust/Other Required: None Job Family: Technical Support Services Job Qualifications: Skills: Help Desk Support, IT End User Support, IT Help Desk Certifications: None…",
-      "url": "https://www.adzuna.com/land/ad/5953934321?se=QF69sgfs8RGtLLur7fOZuA&utm_medium=api&utm_source=4614dda1&v=9C2229F72E1ED234558FB19DE23A16ABE12BDF84",
+      "url": "https://www.adzuna.com/land/ad/5953934321?se=kBXzCk_s8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=4614dda1&v=9C2229F72E1ED234558FB19DE23A16ABE12BDF84",
       "posted": "2026-11-05T02:23:14Z",
       "salary_min": 47736,
       "salary_max": 64584,
@@ -43274,6 +42740,30 @@
       "fingerprint": "2c7a771179e58cd6"
     },
     {
+      "id": "adzuna_5952969844",
+      "title": "GRC Analyst",
+      "company": "Eliassen Group",
+      "location": {
+        "display": "Boston, Suffolk County",
+        "city": "Boston",
+        "state": "MA",
+        "remote": false,
+        "lat": 42.3601,
+        "lng": -71.0589
+      },
+      "description": "GRC Analyst Boston, MA Type: Permanent Category: Security Industry: Communications Standard Hours: Open Reference ID: JN -102026-109260 Date Posted: 10/29/2026 Shortcut: http://careers.eliassen.com/cIkWl4 Description Recommended Jobs Description: Hybrid 3 days onsite in Boston, MA Our client seeks…",
+      "url": "https://www.adzuna.com/details/5952969844?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-04T08:16:02Z",
+      "salary_min": 69053,
+      "salary_max": 69053,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "b7b02b61f7b04af0"
+    },
+    {
       "id": "adzuna_5952937131",
       "title": "Intern",
       "company": "St. Luke's Health System",
@@ -43296,6 +42786,30 @@
         "Cyber"
       ],
       "fingerprint": "ab00d5cb7efef43d"
+    },
+    {
+      "id": "adzuna_5952851889",
+      "title": "Information Security Analyst, FT, Days",
+      "company": "Prisma Health",
+      "location": {
+        "display": "Greenville, Greenville County",
+        "city": "Greenville",
+        "state": "SC",
+        "remote": false,
+        "lat": 34.8526,
+        "lng": -82.394
+      },
+      "description": "Inspire health. Serve with compassion. Be the difference. Job Summary Assists in developing, implementing and administering plans, policies and procedures, techniques, and services ensuring ongoing compliance and security of Prisma Health information resources. Assists with risk and compliance…",
+      "url": "https://www.adzuna.com/details/5952851889?utm_medium=api&utm_source=4614dda1",
+      "posted": "2026-11-04T06:15:54Z",
+      "salary_min": 77579.02,
+      "salary_max": 77579.02,
+      "source": "Adzuna",
+      "federal": false,
+      "categories": [
+        "Cyber"
+      ],
+      "fingerprint": "138125d06862837c"
     },
     {
       "id": "adzuna_5952851105",
@@ -43407,7 +42921,7 @@
         "lng": null
       },
       "description": "Come start your career with some of the brightest and most innovative minds in the country! As a Technical Intern, you will participate in a comprehensive summer internship program designed to provide hands-on experience in a dynamic aerospace and defense environment. You will work alongside…",
-      "url": "https://www.adzuna.com/land/ad/5952682428?se=Lqz55Afs8RG9S4jfcVf4Cw&utm_medium=api&utm_source=4614dda1&v=41D638387B5408B4A4245D2C8D49D9E7D84B83CD",
+      "url": "https://www.adzuna.com/land/ad/5952682428?se=KM07O0_s8RGoEt4B78pcoA&utm_medium=api&utm_source=4614dda1&v=41D638387B5408B4A4245D2C8D49D9E7D84B83CD",
       "posted": "2026-11-04T01:28:57Z",
       "salary_min": 71468.66,
       "salary_max": 71468.66,
@@ -44080,7 +43594,7 @@
         "lng": -118.1271
       },
       "description": "Salary Range: $9,852.82 - $13,278.10 Monthly SUMMARY The Data & Analytics Unit is responsible for collecting, analyzing, and interpreting healthcare data to support decision-making across the Los Angeles County Department of Health Services (DHS). The unit manages patient care and operational data,…",
-      "url": "https://www.adzuna.com/land/ad/5948634403?se=sgzsIQjs8RGv7veKqAY-_g&utm_medium=api&utm_source=4614dda1&v=5E0E69FE592C95FD4ABE2231EC48A08834287BA1",
+      "url": "https://www.adzuna.com/land/ad/5948634403?se=zO9ZdE_s8RGzVo8Z4m09OQ&utm_medium=api&utm_source=4614dda1&v=5E0E69FE592C95FD4ABE2231EC48A08834287BA1",
       "posted": "2026-11-01T00:34:37Z",
       "salary_min": 118233,
       "salary_max": 159337,
@@ -46734,30 +46248,6 @@
       "fingerprint": "cfb1e0dba9a0956a"
     },
     {
-      "id": "gh_affirm_8017340003",
-      "title": "Software Engineer I, Fullstack (Search)",
-      "company": "Affirm",
-      "location": {
-        "display": "Remote US",
-        "city": "Remote US",
-        "state": "",
-        "remote": true,
-        "lat": null,
-        "lng": null
-      },
-      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Search has become the default way consumers discover where to shop, compare options, and decide what to buy across…",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
-      "posted": "2026-10-30T17:15:12-04:00",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Greenhouse",
-      "federal": false,
-      "categories": [
-        "Software"
-      ],
-      "fingerprint": "19224f1dd4c0e390"
-    },
-    {
       "id": "gh_affirm_8017342003",
       "title": "Software Engineer I, Fullstack (Search)",
       "company": "Affirm",
@@ -46780,6 +46270,30 @@
         "Software"
       ],
       "fingerprint": "5354b7f421d6168a"
+    },
+    {
+      "id": "gh_affirm_8017340003",
+      "title": "Software Engineer I, Fullstack (Search)",
+      "company": "Affirm",
+      "location": {
+        "display": "Remote US",
+        "city": "Remote US",
+        "state": "",
+        "remote": true,
+        "lat": null,
+        "lng": null
+      },
+      "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Search has become the default way consumers discover where to shop, compare options, and decide what to buy across…",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
+      "posted": "2026-10-30T17:15:12-04:00",
+      "salary_min": null,
+      "salary_max": null,
+      "source": "Greenhouse",
+      "federal": false,
+      "categories": [
+        "Software"
+      ],
+      "fingerprint": "19224f1dd4c0e390"
     },
     {
       "id": "adzuna_5947056570",
@@ -48879,30 +48393,6 @@
         "AI/ML"
       ],
       "fingerprint": "602d1ffbdbaf0a47"
-    },
-    {
-      "id": "gh_anthropic_5391016008",
-      "title": "Forward Deployed Engineer",
-      "company": "Anthropic",
-      "location": {
-        "display": "Munich, Germany",
-        "city": "Munich",
-        "state": "",
-        "remote": false,
-        "lat": null,
-        "lng": null
-      },
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working…",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
-      "posted": "2026-08-28T16:45:54-04:00",
-      "salary_min": null,
-      "salary_max": null,
-      "source": "Greenhouse",
-      "federal": false,
-      "categories": [
-        "AI/ML"
-      ],
-      "fingerprint": "f6227d20b49bd151"
     },
     {
       "id": "gh_anthropic_5400160008",
