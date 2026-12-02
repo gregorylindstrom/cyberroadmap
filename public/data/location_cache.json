@@ -15105,5 +15105,33 @@
  "haledon|NJ": [
   40.9457,
   -74.1826
+ ],
+ "san francisco; new york city; chicago; seattle|NY": null,
+ "california; colorado; illinois; texas; washington|CA": null,
+ "bennettsville|SC": [
+  34.6255,
+  -79.6898
+ ],
+ "remote us; san francisco|CA": null,
+ "kingsport|TN": [
+  36.5144,
+  -82.5476
+ ],
+ "township of washington|WA": null,
+ "vermillion|MN": [
+  44.6748,
+  -92.9683
+ ],
+ "randolph|MN": [
+  44.5274,
+  -93.0196
+ ],
+ "hampton|MN": [
+  44.6028,
+  -92.9467
+ ],
+ "norton|MA": [
+  41.9718,
+  -71.1894
  ]
 }
