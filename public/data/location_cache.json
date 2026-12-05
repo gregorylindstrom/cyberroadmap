@@ -15186,5 +15186,26 @@
  "california remote; san francisco|CA": null,
  "connecticut remote; new jersey remote; new york|CT": null,
  "frederica|MI": null,
- "fox point|WI": null
+ "fox point|WI": null,
+ "front royal|VA": [
+  38.9268,
+  -78.1796
+ ],
+ "chappaqua|NY": [
+  41.1705,
+  -73.7715
+ ],
+ "spalding|IN": null,
+ "prescott|WA": [
+  46.3539,
+  -118.4097
+ ],
+ "castle rock|MN": [
+  44.5472,
+  -93.1531
+ ],
+ "huntertown|IN": [
+  41.2391,
+  -85.1677
+ ]
 }
