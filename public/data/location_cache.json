@@ -15232,5 +15232,15 @@
  "maples|IN": null,
  "hannersville|TN": null,
  "rains|IN": null,
- "brittons neck|IN": null
+ "brittons neck|IN": null,
+ "remote-friendly (travel required)|CA": null,
+ "argyle|TX": [
+  33.1062,
+  -97.16
+ ],
+ "cheswold|MI": null,
+ "orange|NJ": [
+  40.7696,
+  -74.2077
+ ]
 }
