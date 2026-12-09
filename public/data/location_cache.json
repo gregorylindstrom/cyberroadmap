@@ -15247,5 +15247,11 @@
  "maryland remote|MD": null,
  "copley|OH": null,
  "iola|IN": null,
- "berger|OH": null
+ "berger|OH": null,
+ "falling waters|VA": null,
+ "smyrna|TN": [
+  35.9656,
+  -86.5048
+ ],
+ "youngsville|OH": null
 }
