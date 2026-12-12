@@ -15261,5 +15261,59 @@
  ],
  "boswells tavern|NY": null,
  "stewart afb|NY": null,
- "minnesota remote|MN": null
+ "minnesota remote|MN": null,
+ "poland or romania or dublin|OR": null,
+ "state college|PA": [
+  40.7925,
+  -77.8523
+ ],
+ "east wenatchee|WA": [
+  47.4186,
+  -120.2731
+ ],
+ "rutland|VT": [
+  43.6141,
+  -72.9708
+ ],
+ "weyers cave|VA": [
+  38.2931,
+  -78.9235
+ ],
+ "mason city|IA": [
+  43.1499,
+  -93.1954
+ ],
+ "scottsbluff|NE": [
+  41.872,
+  -103.6619
+ ],
+ "swanton|OH": [
+  41.5945,
+  -83.8718
+ ],
+ "lynchburg|VA": [
+  37.353,
+  -79.1557
+ ],
+ "jamestown|ND": [
+  46.921,
+  -98.7455
+ ],
+ "ada|ID": null,
+ "clarksville|NC": null,
+ "chattahoochee|FL": [
+  30.6834,
+  -84.828
+ ],
+ "el reno|OK": [
+  35.5335,
+  -97.9591
+ ],
+ "bonneville|OR": null,
+ "mandan|ND": [
+  46.8306,
+  -100.9092
+ ],
+ "lake mills|CO": null,
+ "new carrollton|MD": null
 }
