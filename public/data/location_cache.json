@@ -15375,5 +15375,30 @@
  ],
  "valley view|OH": null,
  "uppr moreland|PA": null,
- "ashland|WA": null
+ "ashland|WA": null,
+ "devils lake|ND": [
+  48.1132,
+  -98.8616
+ ],
+ "oakley|CA": [
+  37.994,
+  -121.7036
+ ],
+ "elmira|CA": [
+  38.43,
+  -122.0168
+ ],
+ "birds landing|CA": [
+  38.1504,
+  -121.8443
+ ],
+ "dixon|CA": [
+  38.4403,
+  -121.8088
+ ],
+ "redwood estates|CA": [
+  37.1584,
+  -121.986
+ ],
+ "leeds|CO": null
 }
