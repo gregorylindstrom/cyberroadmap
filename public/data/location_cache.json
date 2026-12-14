@@ -15400,5 +15400,29 @@
   37.1584,
   -121.986
  ],
- "leeds|CO": null
+ "leeds|CO": null,
+ "rodeo|CA": [
+  38.0307,
+  -122.2581
+ ],
+ "ferris|TX": [
+  32.5223,
+  -96.6643
+ ],
+ "montara|CA": [
+  37.5428,
+  -122.5052
+ ],
+ "half moon bay|CA": [
+  37.4791,
+  -122.4459
+ ],
+ "san pablo|CA": [
+  37.9724,
+  -122.3369
+ ],
+ "loch lomond|IN": null,
+ "douglas|CO": null,
+ "indian head park|IL": null,
+ "forest view|IL": null
 }
