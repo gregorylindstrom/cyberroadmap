@@ -15424,5 +15424,22 @@
  "loch lomond|IN": null,
  "douglas|CO": null,
  "indian head park|IL": null,
- "forest view|IL": null
+ "forest view|IL": null,
+ "decatur|GA": [
+  33.7699,
+  -84.295
+ ],
+ "buxton|NC": [
+  35.2525,
+  -75.5722
+ ],
+ "seven springs|FL": null,
+ "mattapoisett|MA": [
+  41.6618,
+  -70.8164
+ ],
+ "fairhaven|MA": [
+  41.6409,
+  -70.8896
+ ]
 }
