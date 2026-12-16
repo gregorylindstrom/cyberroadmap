@@ -15447,5 +15447,12 @@
   -111.8185
  ],
  "san francisco bay|CA": null,
- "scoville|ID": null
+ "scoville|ID": null,
+ "remote california|CA": null,
+ "fort pickett|VA": null,
+ "mesa verde national park|CO": [
+  37.2313,
+  -108.4825
+ ],
+ "setauket|MA": null
 }
