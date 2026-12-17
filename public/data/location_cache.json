@@ -15472,5 +15472,72 @@
   46.3946,
   -117.0645
  ],
- "shady hills|FL": null
+ "shady hills|FL": null,
+ "iowa falls|IA": [
+  42.5138,
+  -93.2709
+ ],
+ "derby|NY": [
+  42.6974,
+  -78.9834
+ ],
+ "townline|NY": null,
+ "colden|NY": [
+  42.6551,
+  -78.6921
+ ],
+ "east aurora|NY": [
+  42.7701,
+  -78.602
+ ],
+ "clarence center|NY": [
+  43.0362,
+  -78.639
+ ],
+ "alden|NY": [
+  42.4725,
+  -73.5807
+ ],
+ "holland|NY": [
+  43.2484,
+  -75.2535
+ ],
+ "lake view|NY": [
+  42.7215,
+  -78.9327
+ ],
+ "clarence|NY": [
+  42.981,
+  -78.6162
+ ],
+ "athol springs|NY": [
+  42.7684,
+  -78.8871
+ ],
+ "spring brook|NY": [
+  42.8072,
+  -78.6676
+ ],
+ "blasdell|NY": null,
+ "north boston|NY": [
+  42.7684,
+  -78.8871
+ ],
+ "west amherst|NY": null,
+ "north evans|NY": [
+  42.6917,
+  -78.9927
+ ],
+ "newstead|NY": null,
+ "snyder|NY": null,
+ "sheldon|WY": null,
+ "crittenden|NY": [
+  42.9473,
+  -78.4744
+ ],
+ "wales center|NY": [
+  42.7673,
+  -78.5856
+ ],
+ "burien|WA": null
 }
