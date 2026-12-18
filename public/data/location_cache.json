@@ -15543,5 +15543,16 @@
  "new york city; san francisco|NY": null,
  "sudley springs|VA": null,
  "long grove|IN": null,
- "kings park|MA": null
+ "kings park|MA": null,
+ "bentonville|AR": [
+  36.3577,
+  -94.2224
+ ],
+ "tennessee remote|TN": null,
+ "tennessee|NC": null,
+ "callahan|NY": null,
+ "blandford|MA": [
+  42.1829,
+  -72.9361
+ ]
 }
