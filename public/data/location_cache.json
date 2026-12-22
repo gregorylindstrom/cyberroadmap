@@ -15589,5 +15589,22 @@
   44.1858,
   -112.3259
  ],
- "chicago|FL": null
+ "chicago|FL": null,
+ "edgartown|MA": [
+  41.3889,
+  -70.5339
+ ],
+ "williston|ND": [
+  48.2257,
+  -103.649
+ ],
+ "pierre|SD": [
+  44.3695,
+  -100.3211
+ ],
+ "rockland|ME": [
+  44.1123,
+  -69.1139
+ ],
+ "avoca|PA": null
 }
