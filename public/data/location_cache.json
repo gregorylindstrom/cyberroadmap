@@ -15614,5 +15614,14 @@
  "mcdowell|VA": null,
  "goshen|WA": null,
  "stead afb|NV": null,
- "north new hyde park|NY": null
+ "north new hyde park|NY": null,
+ "andover|MN": [
+  45.2377,
+  -93.2724
+ ],
+ "alpine forest|CA": null,
+ "country club hills|IL": [
+  41.5637,
+  -87.7247
+ ]
 }
