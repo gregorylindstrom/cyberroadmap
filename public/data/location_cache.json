@@ -15690,5 +15690,14 @@
   -76.065
  ],
  "columbus boro|NY": null,
- "bogalusa|WA": null
+ "bogalusa|WA": null,
+ "albany|GA": [
+  31.5678,
+  -84.1619
+ ],
+ "corvallis|OR": [
+  44.5904,
+  -123.2722
+ ],
+ "maple glen|PA": null
 }
