@@ -15700,5 +15700,18 @@
   -123.2722
  ],
  "maple glen|PA": null,
- "vadnais heights|MN": null
+ "vadnais heights|MN": null,
+ "laramie|WY": [
+  41.1095,
+  -106.219
+ ],
+ "fort dodge|IA": [
+  42.5088,
+  -94.1807
+ ],
+ "medford|OR": [
+  42.2818,
+  -122.9054
+ ],
+ "adelphi|MD": null
 }
